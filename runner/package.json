@@ -1,0 +1,48 @@
+{
+  "name": "@letsdev-it/capy-runner",
+  "version": "0.1.0",
+  "description": "Capy host runner for Backstage",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "yaml": "^2.6.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.5.12",
+    "typescript": "^5.9.0"
+  },
+  "bin": {
+    "capy-runner": "bin/capy-runner.js"
+  },
+  "files": [
+    "dist/",
+    "bin/",
+    "scripts/",
+    "skills/",
+    "capy.example.conf",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "author": "letsdev.it - Marcin Liszewski (MarcinWorkDev)",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/letsdev-it/capy.git",
+    "directory": "runner"
+  }
+}

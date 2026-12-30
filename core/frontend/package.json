@@ -1,0 +1,75 @@
+{
+  "version": "0.1.0",
+  "license": "MIT",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "publishConfig": {
+    "access": "public",
+    "main": "dist/index.esm.js",
+    "types": "dist/index.d.ts"
+  },
+  "name": "@letsdev-it/capy",
+  "backstage": {
+    "role": "frontend-plugin",
+    "pluginId": "capy",
+    "pluginPackages": [
+      "@letsdev-it/capy",
+      "@letsdev-it/capy-backend",
+      "@letsdev-it/capy-node"
+    ],
+    "features": {
+      ".": "@backstage/FrontendPlugin"
+    }
+  },
+  "scripts": {
+    "build": "backstage-cli package build",
+    "lint": "backstage-cli package lint",
+    "test": "backstage-cli package test",
+    "clean": "backstage-cli package clean",
+    "prepack": "backstage-cli package prepack",
+    "postpack": "backstage-cli package postpack"
+  },
+  "dependencies": {
+    "@backstage/core-components": "^0.18.17",
+    "@backstage/core-plugin-api": "^1.13.1",
+    "@backstage/frontend-plugin-api": "^1.1.0",
+    "@backstage/plugin-catalog-react": "^4.1.0",
+    "@letsdev-it/capy-ranch": "workspace:^",
+    "@letsdev-it/capy-react": "workspace:^",
+    "@letsdev-it/capy-specs": "workspace:^",
+    "@material-ui/core": "^4.12.2",
+    "@material-ui/icons": "^4.9.1",
+    "@material-ui/lab": "^4.0.0-alpha.61"
+  },
+  "devDependencies": {
+    "@backstage/cli": "^0.37.0",
+    "@testing-library/dom": "^9.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/user-event": "^14.0.0",
+    "react": "^18.0.2",
+    "react-dom": "^18.0.2",
+    "react-router": "^6.30.2",
+    "react-router-dom": "^6.30.2"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "config.d.ts"
+  ],
+  "configSchema": "config.d.ts",
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router": "^6.30.2",
+    "react-router-dom": "^6.30.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/letsdev-it/capy.git",
+    "directory": "core/frontend"
+  },
+  "homepage": "https://letsdev.it",
+  "description": "Capy frontend for Backstage",
+  "author": "letsdev.it - Marcin Liszewski (MarcinWorkDev)"
+}

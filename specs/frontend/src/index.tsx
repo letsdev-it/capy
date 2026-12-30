@@ -1,0 +1,1 @@
+export { ThemedSpecsPage } from './ThemedSpecsPage';

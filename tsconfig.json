@@ -1,0 +1,21 @@
+{
+  "extends": "@backstage/cli/config/tsconfig.json",
+  "include": [
+    "core/*/src",
+    "core/*/config.d.ts",
+    "ranch/*/src",
+    "ranch/*/config.d.ts",
+    "specs/*/src",
+    "specs/*/config.d.ts",
+    "connectors/*/src",
+    "connectors/*/config.d.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ],
+  "compilerOptions": {
+    "outDir": "dist-types",
+    "rootDir": ".",
+    "jsx": "react-jsx"
+  }
+}

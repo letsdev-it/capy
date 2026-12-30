@@ -1,0 +1,46 @@
+{
+  "version": "0.1.0",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "publishConfig": {
+    "access": "public",
+    "main": "dist/index.cjs.js",
+    "types": "dist/index.d.ts"
+  },
+  "name": "@letsdev-it/capy-linear",
+  "backstage": {
+    "role": "backend-plugin-module",
+    "pluginId": "capy",
+    "pluginPackage": "@letsdev-it/capy-backend"
+  },
+  "scripts": {
+    "build": "backstage-cli package build",
+    "lint": "backstage-cli package lint",
+    "test": "backstage-cli package test",
+    "clean": "backstage-cli package clean",
+    "prepack": "backstage-cli package prepack",
+    "postpack": "backstage-cli package postpack"
+  },
+  "dependencies": {
+    "@backstage/backend-plugin-api": "^1.12.1",
+    "@backstage/config": "^1.3.0",
+    "@letsdev-it/capy-node": "workspace:^",
+    "zod": "^3.25.76 || ^4.0.0"
+  },
+  "devDependencies": {
+    "@backstage/cli": "^0.37.0"
+  },
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/letsdev-it/capy.git",
+    "directory": "connectors/linear"
+  },
+  "homepage": "https://letsdev.it",
+  "description": "Linear goal source for Capy",
+  "author": "letsdev.it - Marcin Liszewski (MarcinWorkDev)"
+}

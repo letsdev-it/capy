@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-types/
+coverage/
+.yarn/
+*.tsbuildinfo
+*.tgz
+.DS_Store
+.env*
+*.pem
+*.local.yaml
+*.log
+artifacts/
