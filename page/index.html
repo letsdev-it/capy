@@ -220,7 +220,7 @@ h2 .st{font-size:15px;vertical-align:.5em}
 @media(max-width:860px){.legend,.harn,.next,.set{grid-template-columns:minmax(0,1fr)}.next{gap:26px}}
 @media(max-width:600px){.proof{grid-template-columns:minmax(0,1fr)}.set .parts,.set>div+div .parts{grid-template-columns:minmax(0,1fr)}}
 
-#lang{display:none}.links{display:flex;gap:26px;align-items:center}.links a,footer a{color:var(--ink);font-weight:600;font-size:.94rem;text-decoration:none}.links a:hover,footer a:hover{color:var(--capy)}
+.links{display:flex;gap:26px;align-items:center}.links a,footer a{color:var(--ink);font-weight:600;font-size:.94rem;text-decoration:none}.links a:hover,footer a:hover{color:var(--capy)}
 .answers{margin:38px 0 0;border-top:1px solid #373b68}.answers details{border-bottom:1px solid #373b68}.answers summary{display:flex;align-items:center;justify-content:space-between;font-size:clamp(17px,1.52vw,20px);line-height:1.4;gap:20px;cursor:pointer;font-weight:600;list-style:none;padding:20px 0}.answers summary::-webkit-details-marker{display:none}.answers summary:after{content:'+';font:400 26px/1 monospace;color:#aaaaff}.answers details[open] summary:after{content:'−'}.answers summary:hover,.answers details[open] summary{color:#babfff}.answers p{color:#c3caeb;max-width:76ch;padding:0 12px 24px 0}.answers a{color:#b4bdff}.answers code{color:#ffca8a}.answers summary:focus-visible{outline-offset:1px}
 #run,#flows,#limits,#back,#now{background:#0b0e26}.band{padding-block:clamp(48px,6.2vw,84px)}.lead{max-width:69ch;color:#c2c7e4}.over{display:block;color:#a8afff;font-weight:700;letter-spacing:.1em;font-size:.84rem;text-transform:uppercase;margin-bottom:15px}.st{white-space:nowrap}#now .proof{margin-bottom:20px}.legend{margin-top:22px}#app .tabs{margin-top:30px}
 #why .in>h2{max-width:23ch}.band h2{letter-spacing:-.036em}.insight{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,70px);margin-top:36px}.insight img{width:88px;height:88px;image-rendering:pixelated}.insight p{color:#bdc3e4;margin-top:8px}.insight h3{margin-top:12px}.insight article{padding-top:8px}.insight a{color:#b4bdff}
@@ -240,101 +240,156 @@ h2 .st{font-size:15px;vertical-align:.5em}
 .hero .slogan{max-width:32ch}.studios,.maturity,.tasklist,.sources,.duet,.life ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,48px);margin:38px 0}.sources,.duet{grid-template-columns:repeat(2,minmax(0,1fr))}.life ol{grid-template-columns:repeat(4,minmax(0,1fr));padding:0;list-style:none;counter-reset:step}.life{margin-top:54px}.life strong{display:block;color:white;margin-bottom:8px}.life li{position:relative;padding-top:24px;border-top:2px solid #6766be}.life li:before{content:'';position:absolute;top:-7px;left:0;width:12px;height:12px;background:#b9baff;box-shadow:0 0 0 5px #818cf825}
 :is(.studios,.maturity,.duet,.sources) p,.life li{font-size:17px;color:#c0c6e8}.studios h3,.duet h3,.sources h3,.maturity h3{margin:12px 0 8px}.sources article,.maturity article{border-top:2px solid #545b9e;padding-top:10px}.sources a{color:#c3c4ff;text-underline-offset:5px}.maturity article:first-child{border-color:var(--ok)}.maturity article:nth-child(2){border-color:var(--capy)}.thesis{font-size:clamp(22px,2.4vw,32px);max-width:48ch;line-height:1.32;font-weight:700;margin:30px 0;letter-spacing:-.02em}
 .bench{display:flex;align-items:end;justify-content:center;gap:14px;height:154px;background:linear-gradient(transparent 30%,#272454 94%,#4b447c 94% 97%,#191837 97%);padding-bottom:10px}.bench img{width:106px;image-rendering:pixelated;animation:breathe 3s steps(2) infinite}.bench>div{width:98px;height:68px;position:relative;margin-bottom:14px;border:6px solid #7778b7;background:#141536;padding:9px;box-shadow:4px 4px #343358}.bench>div:after{content:'';position:absolute;left:31px;width:24px;height:14px;bottom:-20px;background:#62659f;box-shadow:12px 10px #62659f,-12px 10px #62659f}.bench i{display:block;background:var(--ok);width:85%;height:4px;margin-bottom:6px}.bench i:nth-child(2){width:66%}.bench i:nth-child(3){width:92%}.bench i:last-child{width:24%;animation:blink 2s steps(2) infinite}.diff i:nth-child(2){background:#ff888d}.monitor i:first-child{width:100%;height:34px;background:linear-gradient(#999ffc 20%,#2c2e69 20% 65%,#ffb874 65%);animation:none}.monitor:before{content:'';position:absolute;left:55%;top:43%;width:13px;height:18px;background:white;clip-path:polygon(0 0,100% 65%,62% 65%,85% 95%,57% 100%,38% 69%,0 100%);animation:pointer 4s steps(10) infinite}@keyframes blink{50%{opacity:.3}}@keyframes pointer{50%{transform:translate(-20px,6px)}}
-#work,#under,#limits{background:#0c1030}#back,#run{background:#060816}.example{padding:clamp(16px,3vw,38px);background:#191d48;border:1px solid #414883;border-radius:20px}.needline,.phase{display:flex;justify-content:space-between;align-items:center;gap:12px}.example small{display:block;color:#b5bbff;font-size:14px;font-weight:600;margin-bottom:8px}.needline h3{font-size:clamp(21px,2.4vw,29px)}.example b{font-size:15px;color:#ffbe80}.phase{margin-top:28px;gap:6px;flex-wrap:wrap}.phase button{flex:auto;background:#292e61;color:#e4e6ff;font-size:15px}.phase button[aria-pressed=true]{background:#babaff;color:#121431}.phase button:hover{box-shadow:inset 0 0 0 1px #bcbcff}.tasklist{margin:30px 0 20px;gap:24px}.tasklist>div{padding:18px 0;border-top:3px solid #494d7e;display:flex;flex-direction:column}.tasklist h3{font-size:18px;flex:1;margin-bottom:12px}.tasklist .done{border-color:var(--ok)}.tasklist .done b{color:var(--ok)}.tasklist .live{border-color:#ffb063}.tasklist .pending b{color:#bbc1de}#phasecopy{max-width:76ch;color:#dfe3ff;min-height:3.3em}#app .ask p{color:#eee}#app .answers{border-color:#aaa4ff}#app .answers details{border-color:#8f84f9}#app .answers p,#app .answers summary:after,#app .answers summary:hover,#app .answers details[open] summary{color:#fff}#why{background:#0b0e26}
+#work,#under,#limits{background:#0c1030}#back,#run{background:#060816}.example{padding:clamp(16px,3vw,38px);background:#191d48;border:1px solid #414883;border-radius:20px}.goalline,.phase{display:flex;justify-content:space-between;align-items:center;gap:12px}.example small{display:block;color:#b5bbff;font-size:14px;font-weight:600;margin-bottom:8px}.goalline h3{font-size:clamp(21px,2.4vw,29px)}.example b{font-size:15px;color:#ffbe80}.phase{margin-top:28px;gap:6px;flex-wrap:wrap}.phase button{flex:auto;background:#292e61;color:#e4e6ff;font-size:15px}.phase button[aria-pressed=true]{background:#babaff;color:#121431}.phase button:hover{box-shadow:inset 0 0 0 1px #bcbcff}.tasklist{margin:30px 0 20px;gap:24px}.tasklist>div{padding:18px 0;border-top:3px solid #494d7e;display:flex;flex-direction:column}.tasklist h3{font-size:18px;flex:1;margin-bottom:12px}.tasklist .done{border-color:var(--ok)}.tasklist .done b{color:var(--ok)}.tasklist .live{border-color:#ffb063}.tasklist .pending b{color:#bbc1de}#phasecopy{max-width:76ch;color:#dfe3ff;min-height:3.3em}#app .ask p{color:#eee}#app .answers{border-color:#aaa4ff}#app .answers details{border-color:#8f84f9}#app .answers p,#app .answers summary:after,#app .answers summary:hover,#app .answers details[open] summary{color:#fff}#why{background:#0b0e26}
 @media(max-width:900px){.life ol{grid-template-columns:1fr 1fr}.bench{gap:4px}.bench img{width:85px}.bench>div{transform:scale(.8)}}
-@media(max-width:700px){.studios,.maturity,.tasklist,.sources,.duet,.life ol{grid-template-columns:1fr;gap:18px;margin:26px 0}.bench{height:110px}.needline{align-items:start;flex-direction:column}.tasklist>div{padding:10px 0 0}.tasklist h3{margin:0 0 4px}.tasklist small{margin:0 0 4px}.phase button{padding:0 10px;font-size:14px}.life li{padding-top:14px}.hero .slogan{font-size:clamp(18px,5.3vw,23px)}}
+@media(max-width:700px){.studios,.maturity,.tasklist,.sources,.duet,.life ol{grid-template-columns:1fr;gap:18px;margin:26px 0}.bench{height:110px}.goalline{align-items:start;flex-direction:column}.tasklist>div{padding:10px 0 0}.tasklist h3{margin:0 0 4px}.tasklist small{margin:0 0 4px}.phase button{padding:0 10px;font-size:14px}.life li{padding-top:14px}.hero .slogan{font-size:clamp(18px,5.3vw,23px)}}
 @media(prefers-reduced-motion:reduce){.bench *,.bench :before{animation:none!important}}
 
 #work .example{background:#121638;container-type:inline-size}
 #phases{display:grid;grid-template-columns:repeat(6,1fr);margin:0 0 28px;gap:6px}
 #phases button{padding:0 5px}
 .branch{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,0fr);transition:grid-template-columns .48s ease}
-.branch.splitneed{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.branch.splitgoal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .branch .goal,.jobs article{background:#22275b;border:1px solid #494f90;border-radius:14px;padding:24px}
 .branch .goal{padding:clamp(22px,3vw,40px);background:linear-gradient(125deg,#332f78,#242857);border-color:#7670de}
-.needtag{display:flex;align-items:baseline;gap:10px;font-weight:700;color:#d0ccff;font-size:16px}
-.needtag span{font:500 14px ui-monospace,monospace;color:#afaee2}
+.goaltag{display:flex;align-items:baseline;gap:10px;font-weight:700;color:#d0ccff;font-size:16px}
+.goaltag span{font:500 14px ui-monospace,monospace;color:#afaee2}
 .goal h3{max-width:26ch;font-size:clamp(24px,3vw,36px);line-height:1.13;letter-spacing:-.03em;margin:18px 0 12px;text-wrap:balance}
 .goal p{max-width:56ch;color:#d1d6f1;line-height:1.55}.goal b{display:block;margin-top:22px}
 .children{overflow:hidden;opacity:0;transition:opacity .24s}.children[hidden]{display:none}
-.splitneed .children{opacity:1;transition-delay:.18s}
+.splitgoal .children{opacity:1;transition-delay:.18s}
 .jobs{position:relative;width:50cqi;padding-left:52px;display:grid;gap:12px}
 .jobs:before,.jobs article:before{content:"";position:absolute;background:#777acc;height:2px;top:50%;left:0;width:27px}
 .jobs:after{content:"";position:absolute;left:25px;top:calc(16.666% - 4px);bottom:calc(16.666% - 4px);width:2px;background:#777acc}
 .jobs article{position:relative;padding:14px 18px;background:#1a1f48}.jobs{grid-auto-rows:1fr}
 .jobs article:before{left:-27px}.jobs article:after{content:"";position:absolute;left:-4px;top:calc(50% - 2px);background:#adafff;width:7px;height:7px;border-radius:50%}
-.jobs .needtag{font-size:14px;color:#b5bbff}.jobs h4{font-size:17px;margin:4px 0 8px;line-height:1.32}.jobmeta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 10px;font-size:14px;color:#c6caec}.jobmeta span:before{content:"Workflow · ";color:#a1abd6}.jobmeta b{font-size:14px}
+.jobs .goaltag{font-size:14px;color:#b5bbff}.jobs h4{font-size:17px;margin:4px 0 8px;line-height:1.32}.jobmeta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 10px;font-size:14px;color:#c6caec}.jobmeta span:before{content:"Workflow · ";color:#a1abd6}.jobmeta b{font-size:14px}
 .jobs .pending b{color:#c1c6eb}.jobs .live{border-color:#f5af6c}.jobs .done b,.goal.done b{color:var(--ok)}
 #phasecopy{min-height:0;margin-top:24px;max-width:78ch}
 @container(max-width:780px){
 #phases{grid-template-columns:repeat(3,1fr);margin-bottom:18px}
-.branch,.branch.splitneed{display:block}.jobs{width:100%;padding:22px 0 0 18px;gap:10px;grid-auto-rows:auto}
+.branch,.branch.splitgoal{display:block}.jobs{width:100%;padding:22px 0 0 18px;gap:10px;grid-auto-rows:auto}
 .jobs:before,.jobs:after{display:none}.jobs article{padding:12px}.jobs article:before{left:-12px;width:2px;height:calc(100% + 13px);top:-12px}.jobs article:first-child:before{top:-23px;height:calc(100% + 24px)}.jobs article:last-child:before{height:calc(50% + 12px)}.jobs article:after{width:12px;height:2px;border-radius:0;left:-12px;top:50%;background:#777acc}.goal h3{margin:9px 0;font-size:23px}.goal p{font-size:15px}.goal b{margin-top:12px}.branch .goal{padding:16px}
 }
 @container(max-width:335px){#phases{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){.branch,.branch .children{transition:none}}
 #start .links .repo{display:inline-flex;color:var(--capy);border:1px solid currentColor;padding:7px 12px;border-radius:9px}
 #start .links .repo:hover{background:var(--capy);color:var(--bg)}
-@media(max-width:1050px){#start .links a[href="#why"]{display:none}}
+
 @media(max-width:630px){#start .links a:not(.repo){display:none}}
 #product .duet img{height:82px;width:auto;object-fit:contain;display:block;margin-bottom:16px}
 #product a,footer a.repo{color:var(--capy)}
 footer .in{flex-wrap:wrap;gap:18px}
+
+html[lang=en] .tag-gloss{display:none}
+#start .top{gap:20px}
+#start .links{margin-left:auto;gap:clamp(12px,1.65vw,26px)}
+.languages{order:2;display:flex;flex:none;padding:3px;border:1px solid #494f7a;border-radius:12px;background:#0c1030}
+.languages button{min-height:34px;padding:0 10px;font-size:14px;border-radius:8px;color:#c3caed;background:transparent}
+.languages button[aria-pressed=true]{background:#d7dcff;color:#0c1030}
+.languages button:hover{box-shadow:inset 0 0 0 1px var(--ind)}
+@media(max-width:1060px){#start .links a[href="#under"],#start .links a[href="#app"]{display:none}}
+@media(max-width:820px){#start .links a:not(.repo){display:none}}
+@media(max-width:540px){#start .top{gap:8px;padding:14px 4vw}#start .brand img{width:clamp(100px,32vw,145px)}#start .links .repo{padding:7px 8px;font-size:13px}.languages button{padding:0 8px}}
+
+#specs{margin:32px 0 42px;border:1px solid #444d80;border-radius:20px;overflow:hidden;background:#101538}
+.spec-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px 22px;background:#1a2149}
+.spec-heading code{font-size:14px;color:#dadfff}
+.spec-steps{display:flex;gap:6px;flex-wrap:wrap}
+.spec-steps button{font-size:14px;min-height:38px;padding:0 12px;color:#dbe1ff;background:transparent}
+.spec-steps button[aria-pressed=true]{color:#111533;background:#c4ccff}
+.spec-steps button:hover{box-shadow:inset 0 0 0 1px var(--ind)}
+.spec-content{padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(18px,3vw,36px);align-items:center}
+.spec-content [hidden]{display:none}
+.spec-content p{font-size:17px;color:#cdd4f0;line-height:1.55;margin:10px 0 0}
+.spec-diff{font:15px/1.6 ui-monospace,monospace}
+.spec-diff div{padding:12px 16px;border-radius:9px}
+.spec-diff div:first-child{background:#391e38;color:#ffb6bd;margin-bottom:6px}
+.spec-diff div:last-child{background:#10373c;color:#a9f6d8}
+@media(max-width:720px){.spec-content{grid-template-columns:1fr}.spec-heading{padding:14px}.spec-steps button{padding:0 9px}}
 </style>
 </head>
 <body>
 <header id="start">
   <canvas id="sky" class="px" aria-hidden="true"></canvas>
-  <div class="top"><a class="brand" href="https://letsdev.it/blog/"><img src="img/letsdev.png" alt="letsdev.it" width="720" height="68"></a><button id="lang" class="alt">Polski</button><nav class="links"><a href="#work">Jak to działa</a><a href="#run">Przykłady</a><a href="#under">Pod maską</a><a href="#app">Panel</a><a href="#product">Moduły</a><a href="https://github.com/letsdev-it/capy" class="repo">GitHub ↗</a></nav></div>
+  <div class="top"><a class="brand" href="https://letsdev.it/blog/"><img src="img/letsdev.png" alt="letsdev.it" width="720" height="68"></a><div class="languages" role="group" aria-label="Język" data-en-aria-label="Language">
+  <button type="button" lang="pl" aria-label="Polski" data-language="pl" aria-pressed="true">PL</button>
+  <button type="button" lang="en" aria-label="English" data-language="en" aria-pressed="false">EN</button>
+</div><nav class="links"><a href="#product" data-en="Modules">Moduły</a><a href="#work" data-en="How it works">Jak to działa</a><a href="#run" data-en="Examples">Przykłady</a><a href="#under" data-en="Under the hood">Pod maską</a><a href="#app" data-en="Dashboard">Panel</a><a href="https://github.com/letsdev-it/capy" class="repo">GitHub ↗</a></nav></div>
   <div class="hero">
     <h1>Capy</h1>
 
-<p class="slogan">Agenci z wolnego wybiegu.<br>Wiele stad. Jedno ranczo.</p>
-<p>W Backstage opisujesz zmianę, zatwierdzasz plan i sprawdzasz wynik. Agenci AI pracują na Twoich maszynach, a Capy pokazuje, gdzie potrzebują Twojej decyzji.</p>
+<p class="slogan" data-en="Free-range agents.&lt;br&gt;Many herds. One ranch.">Agenci z wolnego wybiegu.<br>Wiele stad. Jedno ranczo.</p>
+<p data-en="Describe a change in Backstage, approve the plan, and review the result. AI agents work on your machines, and Capy shows you where they need a decision.">W Backstage opisujesz zmianę, zatwierdzasz plan i sprawdzasz wynik. Agenci AI pracują na Twoich maszynach, a Capy pokazuje, gdzie potrzebują Twojej decyzji.</p>
   </div>
   <div id="ranch"></div>
 </header>
 <section class="band" id="product"><div class="in">
-<span class="over">Capy w Backstage</span>
-<h2>Od specyfikacji do zmiany w kodzie</h2>
-<p class="lead">Chcesz umożliwić zakupy bez zakładania konta. W Specs uzgadniasz z zespołem, jak ma działać formularz. Z zatwierdzonej wersji dokumentu możesz utworzyć cel dla Ranch.</p>
+<span class="over" data-en="Capy in Backstage">Capy w Backstage</span>
+<h2 data-en="From specification to code change">Od specyfikacji do zmiany w kodzie</h2>
+<p class="lead" data-en="You want to enable guest checkout. In Specs, open the service documentation from the Backstage catalog and agree with your team on what should happen when a payment fails. When the requirements are ready to implement, you can turn the pull request into a goal in Ranch.">Chcesz umożliwić zakupy bez konta. W Specs otwierasz dokument usługi w katalogu Backstage i ustalasz z zespołem, co ma się stać, gdy płatność się nie powiedzie. Gdy wymagania są gotowe do realizacji, możesz utworzyć z pull requestu cel (Goal) w Ranch.</p>
 <div class="duet">
-<article><img src="img/capy-reading.png" alt=""><h3>Specs</h3><p>Otwórz dokumentację w katalogu Backstage. Edytuj ją wizualnie lub w Markdown. Zmiany zapisują się lokalnie, a kiedy chcesz je pokazać zespołowi, wysyłasz je do roboczego pull requestu.</p></article>
-<article><img src="img/busy.png" class="px" alt=""><h3>Ranch</h3><p>Sprawdź plan, ustal zależności między zadaniami i przydziel role. Ranch koordynuje wykonanie i recenzje. W skrzynce Inbox znajdziesz pytania agentów i zmiany czekające na Twoją decyzję.</p></article>
+<article><img src="img/capy-reading.png" alt=""><h3>Specs</h3><p data-en="Read TechDocs and browse document history in the Backstage catalog. Edit visually or in Markdown, compare your local changes, and push them to a draft pull request on GitHub. With Ranch enabled and the right permissions, you can create a goal from a specific document revision or the changes in a pull request.">Czytaj dokumenty TechDocs i ich historię w katalogu Backstage. Edytuj je wizualnie lub w Markdown. Porównaj lokalne zmiany i wyślij je do roboczego pull requestu w GitHubie. Gdy Ranch jest włączony i masz uprawnienia, możesz utworzyć cel na podstawie konkretnej wersji dokumentu lub zmian z pull requestu.</p></article>
+<article><img src="img/busy.png" class="px" alt=""><h3 data-en="Ranch">Ranch</h3><p data-en="Review the plan, set task dependencies, and assign roles. Ranch coordinates delivery and reviews. The Inbox shows questions from agents and changes awaiting your decision.">Sprawdź plan, ustal zależności między zadaniami i przydziel role. Ranch koordynuje wykonanie i recenzje. W skrzynce Inbox znajdziesz pytania agentów i zmiany czekające na Twoją decyzję.</p></article>
 </div>
-<p class="lead">Oba moduły włączasz niezależnie w jednej instalacji Capy. GitHub obsługuje dokumenty i kod, a Linear może dostarczać cele. Do uruchamiania agentów instalujesz osobno <a href="https://github.com/letsdev-it/capy/tree/main/runner">Runnera</a> na wybranych maszynach.</p>
-<a href="https://github.com/letsdev-it/capy#installation">Instalacja w Backstage →</a>
+<div id="specs">
+  <div class="spec-heading">
+    <code>Specs · checkout.md</code>
+    <div class="spec-steps" role="group" aria-label="Przykład pracy w Specs" data-en-aria-label="Specs example">
+      <button aria-pressed="true" data-en="Local edit">Lokalnie</button>
+      <button aria-pressed="false" data-en="Draft PR">Draft PR</button>
+      <button aria-pressed="false" data-en="Goal">Cel</button>
+    </div>
+  </div>
+  <div class="spec-content">
+    <div class="spec-diff">
+      <div data-en="− Sign in to place your order.">− Zaloguj się, aby złożyć zamówienie.</div>
+      <div data-en="+ You can check out as a guest. We’ll email your confirmation.">+ Możesz kupić bez konta. Potwierdzenie wyślemy e-mailem.</div>
+    </div>
+    <div aria-live="polite">
+      <article><h3 data-en="Who can see my edits?">Kto widzi moje zmiany?</h3>
+        <p data-en="Only you, in this browser. Specs saves your work locally as you type. Open the diff to review the Markdown before you push.">Na razie tylko Ty, w tej przeglądarce. Specs zapisuje tekst lokalnie podczas pisania. Przed wysłaniem możesz sprawdzić różnice w Markdownie.</p></article>
+      <article hidden><h3 data-en="What happens when I push?">Co się dzieje po wysłaniu?</h3>
+        <p data-en="Teammates with write access can open the same draft PR and edit the pushed version. If someone changes it while you work, Specs lets you compare the versions and resolve conflicts before pushing again.">Osoby z prawem zapisu mogą otworzyć ten sam roboczy PR i edytować wysłaną wersję. Jeśli ktoś ją zmieni, zanim wyślesz kolejną poprawkę, w Specs porównasz wersje i rozwiążesz konflikty.</p></article>
+      <article hidden><h3 data-en="What does the Planner receive?">Co dostaje Planner?</h3>
+        <p data-en="With Ranch enabled and planning access, create a goal for guest checkout. The plan uses the selected revision. Linked goals show whether the document has changed since planning began.">Jeśli masz dostęp do planowania i Ranch jest włączony, możesz utworzyć cel dotyczący zakupów bez konta. Podstawą planu jest wybrana wersja. Przy powiązanym celu sprawdzisz, czy dokument zmienił się od tego czasu.</p></article>
+    </div>
+  </div>
+</div>
+<p class="lead"><span data-en="A single Capy installation has one shared Core and two modules, Specs and Ranch. Both are enabled by default and can be disabled independently. The GitHub connector provides access to documents and code, and the Linear connector can supply goals. Install the standalone ">Jedna instalacja Capy ma wspólny Core i dwa moduły, Specs i Ranch. Oba są domyślnie włączone i można je wyłączać niezależnie. Konektor GitHub obsługuje dokumenty i kod, a konektor Linear może dostarczać cele. Do uruchamiania agentów instalujesz osobno </span><a href="https://github.com/letsdev-it/capy/tree/main/runner" data-en="Runner">Runnera</a><span data-en=" on the machines that will run agents."> na wybranych maszynach.</span></p>
+<a href="https://github.com/letsdev-it/capy#installation" data-en="Install in Backstage →">Instalacja w Backstage →</a>
 </div></section>
-<section class="band" id="reason"><div class="in"><span class="over">Organizacja pracy</span><h2>Agenci potrafią już pracować samodzielnie. A razem?</h2><p class="lead">Dziesięciu dobrych specjalistów to jeszcze nie zespół. Każdy wie, jak wykonać swoją część pracy. Ktoś musi jeszcze ustalić, co można zacząć, na czyj wynik trzeba poczekać i kto sprawdzi całość.</p>
+<section class="band" id="reason"><div class="in"><span class="over" data-en="Organizing work">Organizacja pracy</span><h2 data-en="Agents can already work independently. How do they work together?">Agenci potrafią już pracować samodzielnie. A razem?</h2><p class="lead" data-en="Ten skilled specialists still need coordination. Each knows how to do their part. Someone has to decide what can start, whose results are needed first, and who will review the work.">Dziesięciu dobrych specjalistów to jeszcze nie zespół. Każdy wie, jak wykonać swoją część pracy. Ktoś musi jeszcze ustalić, co można zacząć, na czyj wynik trzeba poczekać i kto sprawdzi całość.</p>
 <div class="studios">
-<article><div class="bench"><img src="img/busy.png" alt=""><div class="term"><i></i><i></i><i></i><i></i></div></div><h3>Linux bez pulpitu</h3><p>Do zmiany w API i uruchomienia testów jednostkowych wystarczą repozytorium, terminal i lekki host.</p></article>
-<article><div class="bench"><img src="img/idle.png" alt=""><div class="monitor"><i></i></div></div><h3>Stanowisko z przeglądarką</h3><p>Ten sam model na maszynie z pulpitem może przejść przez formularz jak użytkownik. Szkoda zajmować to stanowisko kompilacją.</p></article>
-<article><div class="bench"><img src="img/waiting-for-human.png" alt=""><div class="diff"><i></i><i></i><i></i><i></i></div></div><h3>Osobna recenzja</h3><p>Inny model, świeża sesja i dostęp do kodu tylko do odczytu. Recenzent może zakwestionować rozwiązanie, choć sam nie zmieni plików.</p></article>
+<article><div class="bench"><img src="img/busy.png" alt=""><div class="term"><i></i><i></i><i></i><i></i></div></div><h3 data-en="Headless Linux">Linux bez pulpitu</h3><p data-en="A repository, a terminal, and a lightweight host are enough to change an API and run its unit tests.">Do zmiany w API i uruchomienia testów jednostkowych wystarczą repozytorium, terminal i lekki host.</p></article>
+<article><div class="bench"><img src="img/idle.png" alt=""><div class="monitor"><i></i></div></div><h3 data-en="A workstation with a browser">Stanowisko z przeglądarką</h3><p data-en="Give the same model a desktop and it can walk through a form as a user would. Keep that workstation free for tests that need it.">Ten sam model na maszynie z pulpitem może przejść przez formularz jak użytkownik. Szkoda zajmować to stanowisko kompilacją.</p></article>
+<article><div class="bench"><img src="img/waiting-for-human.png" alt=""><div class="diff"><i></i><i></i><i></i><i></i></div></div><h3 data-en="Independent review">Osobna recenzja</h3><p data-en="A different model starts a fresh session with read-only access to the code. The reviewer can challenge the implementation without editing the files.">Inny model, świeża sesja i dostęp do kodu tylko do odczytu. Recenzent może zakwestionować rozwiązanie, choć sam nie zmieni plików.</p></article>
 </div>
-<p class="lead">O możliwościach agenta decydują też narzędzia, uprawnienia i środowisko. Jak w różnych działach jednej firmy, każde stado może mieć własną specjalizację. Jedno korzysta z lokalnego modelu, inne z usług zewnętrznego dostawcy. Różnić się mogą też harnessy, czyli programy prowadzące sesje agentów.</p>
-<p class="thesis">Agent wybiera, jak wykonać zadanie. Wspólne reguły określają, kiedy wynik jego pracy może trafić dalej.</p>
-<div class="answers"><details><summary>Czy Claude Code albo Codex nie wystarczy?</summary><p>Do pojedynczej poprawki często wystarczy. Capy Ranch przydaje się, gdy kilka zadań ma wspólne zależności albo każda zmiana musi przejść niezależną recenzję. Wtedy reguły obowiązują również po zmianie modelu lub instrukcji agenta.</p></details><details><summary>Kto przydziela pracę i czy uwzględnia dostęp do przeglądarki?</summary><p>Runner zgłasza wolne miejsca w stadach na swoim hoście. Ranch Foreman przydziela pracę na podstawie wymaganej roli i dostępności. Dopiero wtedy runner uruchamia Capy, która wykonuje zadanie. Automatyczny dobór według cech środowiska, takich jak dostęp do przeglądarki, jest w planie.</p></details></div></div></section>
-<section class="band" id="work"><div class="in"><span class="over">Model pracy</span><h2>Wszystko zaczyna się od celu</h2><p class="lead">Cel (Goal) opisuje rezultat, na którym Ci zależy. Może pochodzić z tablicy, ze Specs albo z panelu. Jeden cel może wymagać kilku zadań (Task). Każde ma swój przebieg i własne kryterium ukończenia.</p>
-<div class="duet"><article><h3>Planning · skąd biorą się zadania?</h3><p>Ranch Planner analizuje cel i sprawdza, co już jest na tablicy. Jeśli ma dostęp do kodu, może też zajrzeć do repozytorium. Proponuje zadania, zależności i workflow dla każdego z nich. Ty zatwierdzasz, poprawiasz albo odsyłasz plan.</p></article><article><h3>Delivery · jak powstaje wynik?</h3><p>Po zatwierdzeniu planu Ranch Foreman sprawdza zależności i przydziela pracę odpowiednim stadom. Silnik prowadzi każde zadanie przez wybrany workflow. Jeden może zakończyć się odpowiedzią na pytanie, drugi scaleniem kodu, trzeci zaakceptowanym tekstem.</p></article></div>
+<p class="lead" data-en="An agent’s capabilities also depend on its tools, permissions, and environment. Each herd can specialize. One might use a local model and another a hosted model. OpenCode currently runs agent sessions. Support for other harnesses is planned.">O możliwościach agenta decydują też narzędzia, uprawnienia i środowisko. Jak w różnych działach jednej firmy, każde stado może mieć własną specjalizację. Jedno korzysta z lokalnego modelu, inne z usług zewnętrznego dostawcy. Obecnie sesje agentów prowadzi OpenCode. Obsługa innych harnessów jest w planach.</p>
+<p class="thesis" data-en="The agent chooses how to do the task. Shared rules determine when the result can move forward.">Agent wybiera, jak wykonać zadanie. Wspólne reguły określają, kiedy wynik jego pracy może trafić dalej.</p>
+<div class="answers"><details><summary data-en="Is Claude Code or Codex enough on its own?">Czy Claude Code albo Codex nie wystarczy?</summary><p data-en="Often, yes, for a single fix. Capy Ranch helps when several tasks depend on each other or every change needs an independent review. The same rules still apply if you change the model or the agent’s instructions.">Do pojedynczej poprawki często wystarczy. Capy Ranch przydaje się, gdy kilka zadań ma wspólne zależności albo każda zmiana musi przejść niezależną recenzję. Wtedy reguły obowiązują również po zmianie modelu lub instrukcji agenta.</p></details><details><summary data-en="Who assigns work, and do they check for browser access?">Kto przydziela pracę i czy uwzględnia dostęp do przeglądarki?</summary><p data-en="The Runner reports free slots in the herds on its host. The Ranch Foreman assigns work based on the required role and available capacity. The Runner then starts a Capy to do the task. Matching automatically on host capabilities such as browser access is planned.">Runner zgłasza wolne miejsca w stadach na swoim hoście. Ranch Foreman przydziela pracę na podstawie wymaganej roli i dostępności. Dopiero wtedy runner uruchamia Capy, która wykonuje zadanie. Automatyczny dobór według cech środowiska, takich jak dostęp do przeglądarki, jest w planie.</p></details></div></div></section>
+<section class="band" id="work"><div class="in"><span class="over" data-en="How work is organized">Model pracy</span><h2 data-en="Every change starts with a goal">Wszystko zaczyna się od celu</h2><p class="lead" data-en="A goal describes the outcome you want. It can come from an external board, Specs, or the Capy dashboard. A goal can require several tasks, each with its own workflow and completion criteria.">Cel (Goal) opisuje rezultat, na którym Ci zależy. Może pochodzić z tablicy, ze Specs albo z panelu. Jeden cel może wymagać kilku zadań (Task). Każde ma swój przebieg i własne kryterium ukończenia.</p>
+<div class="duet"><article><h3 data-en="Planning · How do tasks get defined?">Planning · skąd biorą się zadania?</h3><p data-en="The Ranch Planner analyzes the goal and checks what is already on the board. With code access, it can also inspect the repository. It proposes tasks, dependencies, and a workflow for each task. You can approve the plan, edit it, or send it back.">Ranch Planner analizuje cel i sprawdza, co już jest na tablicy. Jeśli ma dostęp do kodu, może też zajrzeć do repozytorium. Proponuje zadania, zależności i workflow dla każdego z nich. Ty zatwierdzasz, poprawiasz albo odsyłasz plan.</p></article><article><h3 data-en="Delivery · How does the work get done?">Delivery · jak powstaje wynik?</h3><p data-en="Once the plan is approved, the Ranch Foreman checks dependencies and assigns work to the right herds. The engine runs each task through its chosen workflow. One might end with an answer to a question, another with merged code, and another with approved copy.">Po zatwierdzeniu planu Ranch Foreman sprawdza zależności i przydziela pracę odpowiednim stadom. Silnik prowadzi każde zadanie przez wybrany workflow. Jeden może zakończyć się odpowiedzią na pytanie, drugi scaleniem kodu, trzeci zaakceptowanym tekstem.</p></article></div>
 <div class="example">
-<div id="phases" class="phase" role="group" aria-label="Etapy realizacji celu"><button>Cel</button><button>Propozycja</button><button>Analiza</button><button>Formularz</button><button>Wiadomość</button><button>Gotowe</button></div>
+<div id="phases" class="phase" role="group" aria-label="Etapy realizacji celu" data-en-aria-label="Goal delivery stages"><button data-en="Goal">Cel</button><button data-en="Proposal">Propozycja</button><button data-en="Analysis">Analiza</button><button data-en="Checkout form">Formularz</button><button data-en="Email">Wiadomość</button><button data-en="Done">Gotowe</button></div>
 <div class="branch">
-<article class="goal"><div class="needtag">Cel <span>Goal</span></div>
-<h3>Gość może kupić bez zakładania konta</h3>
-<p>Klient chce złożyć zamówienie, zapłacić i dostać potwierdzenie e-mailem bez rejestracji w sklepie.</p>
-<b id="needstate"></b></article>
+<article class="goal"><div class="goaltag"><span class="tag-label" style="font:inherit;color:inherit" data-en="Goal">Cel</span> <span class="tag-gloss">Goal</span></div>
+<h3 data-en="Guests can check out without an account">Gość może kupić bez zakładania konta</h3>
+<p data-en="A customer wants to place an order, pay, and receive a confirmation email without registering for an account.">Klient chce złożyć zamówienie, zapłacić i dostać potwierdzenie e-mailem bez rejestracji w sklepie.</p>
+<b id="goalstate"></b></article>
 <div class="children" hidden><div class="jobs">
-<article><div class="needtag">Zadanie 1 <span>Task</span></div><h4>Jak sklep obsługuje nieudane płatności?</h4><div class="jobmeta"><span>Question about code</span><b></b></div></article>
-<article><div class="needtag">Zadanie 2 <span>Task</span></div><h4>Formularz zakupu dla gościa</h4><div class="jobmeta"><span>Development</span><b></b></div></article>
-<article><div class="needtag">Zadanie 3 <span>Task</span></div><h4>Wiadomość z potwierdzeniem zakupu</h4><div class="jobmeta"><span>Reviewed text</span><b></b></div></article>
+<article><div class="goaltag"><span class="tag-label" style="font:inherit;color:inherit" data-en="Task 1">Zadanie 1</span> <span class="tag-gloss">Task</span></div><h4 data-en="How does the store handle failed payments?">Jak sklep obsługuje nieudane płatności?</h4><div class="jobmeta"><span>Question about code</span><b></b></div></article>
+<article><div class="goaltag"><span class="tag-label" style="font:inherit;color:inherit" data-en="Task 2">Zadanie 2</span> <span class="tag-gloss">Task</span></div><h4 data-en="Guest checkout form">Formularz zakupu dla gościa</h4><div class="jobmeta"><span>Development</span><b></b></div></article>
+<article><div class="goaltag"><span class="tag-label" style="font:inherit;color:inherit" data-en="Task 3">Zadanie 3</span> <span class="tag-gloss">Task</span></div><h4 data-en="Order confirmation email">Wiadomość z potwierdzeniem zakupu</h4><div class="jobmeta"><span>Reviewed text</span><b></b></div></article>
 </div></div></div>
 <p id="phasecopy" aria-live="polite"></p></div>
-<div class="answers"><details><summary>Co oznaczają statusy zadania?</summary><p>Zadanie czeka na plan lub poprzedników (<code>planned</code>), potem na miejsce dla workflow (<code>ready</code>). W trakcie pracy (<code>in_progress</code>) może czekać na zasób (<code>waiting</code>) albo człowieka (<code>needs_human</code>). Kończy się sukcesem, błędem lub anulowaniem. Tylko sukces odblokowuje zależne zadania.</p></details><details><summary>Kiedy cel jest zakończony?</summary><p>Status celu wynika ze stanu zadań. Gdy wszystkie mają wynik końcowy i przynajmniej jedno się udało, cel otrzymuje <code>done</code>. Jeśli żadne się nie udało, otrzymuje <code>canceled</code>. Cel można też wycofać lub zastąpić innym. Dlatego przy częściowym powodzeniu warto sprawdzić wyniki poszczególnych zadań.</p></details><details><summary>Czy plan musi tworzyć agent?</summary><p>Zadania i ich workflow możesz określić samodzielnie. Ranch Planner przydaje się szczególnie wtedy, gdy podział wymaga sprawdzenia istniejącego kodu lub innych prac na tablicy.</p></details></div></div></section>
-<section class="band" id="flows"><div class="in"><span class="over">Edytor workflow</span><h2>Twoje ranczo, Twoje zasady.</h2><p class="lead">W edytorze łączysz role, warunki, pętle, testy i decyzje człowieka. Ten sam zestaw kroków można wykorzystać w kolejnych zadaniach. Każdy przebieg zachowuje wersję schematu, z którą wystartował.</p>  <div id="wfs"></div>
-<div class="answers"><details><summary>Co zostawić modelowi, a co sprawdzać w kodzie?</summary><p>Agent oceni, czy uwaga recenzenta ma sens. Kod sprawdzi, czy zmianę ocenił ktoś inny niż autor i czy recenzja dotyczy aktualnego commita. Te warunki pozostają w mocy po zmianie modelu.</p></details><details><summary>Co się stanie, jeśli zmienię workflow w trakcie pracy?</summary><p>Trwający przebieg zachowuje wersję, z którą wystartował. Nową definicję można zastosować przez jawny restart. To może oznaczać powtórzenie pracy DEV, a po pierwszej próbie mogą zostać gałąź i PR.</p></details></div></div></section>
+<div class="answers"><details><summary data-en="What do the task statuses mean?">Co oznaczają statusy zadania?</summary><p data-en="A task starts as &lt;code&gt;planned&lt;/code&gt; while it awaits planning or prerequisites, then moves to &lt;code&gt;ready&lt;/code&gt; while it awaits a workflow slot. Once &lt;code&gt;in_progress&lt;/code&gt;, it can pause for a resource (&lt;code&gt;waiting&lt;/code&gt;) or a decision from a person (&lt;code&gt;needs_human&lt;/code&gt;). It ends in success, failure, or cancellation. Only success unlocks dependent tasks.">Zadanie czeka na plan lub poprzedników (<code>planned</code>), potem na miejsce dla workflow (<code>ready</code>). W trakcie pracy (<code>in_progress</code>) może czekać na zasób (<code>waiting</code>) albo człowieka (<code>needs_human</code>). Kończy się sukcesem, błędem lub anulowaniem. Tylko sukces odblokowuje zależne zadania.</p></details><details><summary data-en="When is a goal complete?">Kiedy cel jest zakończony?</summary><p data-en="The goal status follows the status of its tasks. Once every task has finished, the goal becomes &lt;code&gt;done&lt;/code&gt; if at least one task succeeded, or &lt;code&gt;canceled&lt;/code&gt; if none did. You can also withdraw or replace a goal. If some tasks failed, check the individual task outcomes.">Status celu wynika ze stanu zadań. Gdy wszystkie mają wynik końcowy i przynajmniej jedno się udało, cel otrzymuje <code>done</code>. Jeśli żadne się nie udało, otrzymuje <code>canceled</code>. Cel można też wycofać lub zastąpić innym. Dlatego przy częściowym powodzeniu warto sprawdzić wyniki poszczególnych zadań.</p></details><details><summary data-en="Does an agent have to create the plan?">Czy plan musi tworzyć agent?</summary><p data-en="You can define the tasks and workflows yourself. The Ranch Planner is especially helpful when breaking down the work requires checking existing code or related work on the board.">Zadania i ich workflow możesz określić samodzielnie. Ranch Planner przydaje się szczególnie wtedy, gdy podział wymaga sprawdzenia istniejącego kodu lub innych prac na tablicy.</p></details></div></div></section>
+<section class="band" id="flows"><div class="in"><span class="over" data-en="Workflow editor">Edytor workflow</span><h2 data-en="Your ranch, your rules.">Twoje ranczo, Twoje zasady.</h2><p class="lead" data-en="Use the editor to combine roles, conditions, loops, tests, and decisions made by people. Reuse those steps across tasks. Each run keeps the workflow version it started with.">W edytorze łączysz role, warunki, pętle, testy i decyzje człowieka. Ten sam zestaw kroków można wykorzystać w kolejnych zadaniach. Każdy przebieg zachowuje wersję schematu, z którą wystartował.</p>  <div id="wfs"></div>
+<div class="answers"><details><summary data-en="What should the model decide, and what should code verify?">Co zostawić modelowi, a co sprawdzać w kodzie?</summary><p data-en="An agent can judge whether a reviewer’s feedback makes sense. Code can verify that the reviewer and author are different and that the review covers the current commit. Those checks still apply if you switch models.">Agent oceni, czy uwaga recenzenta ma sens. Kod sprawdzi, czy zmianę ocenił ktoś inny niż autor i czy recenzja dotyczy aktualnego commita. Te warunki pozostają w mocy po zmianie modelu.</p></details><details><summary data-en="What happens if I change a workflow during a run?">Co się stanie, jeśli zmienię workflow w trakcie pracy?</summary><p data-en="An active run keeps its starting version. To use the new definition, explicitly restart the run. The development work may run again, and the branch and pull request from the first attempt may still exist.">Trwający przebieg zachowuje wersję, z którą wystartował. Nową definicję można zastosować przez jawny restart. To może oznaczać powtórzenie pracy DEV, a po pierwszej próbie mogą zostać gałąź i PR.</p></details></div></div></section>
+
 <section class="band" id="run"><div class="in">
 
-<span class="over">Przykład · Development</span><h2>Od zmiany w kodzie do merge’a</h2><p class="lead">Weźmy formularz zakupów bez konta z przykładowego planu. Zobacz, jak mógłby przebiec jego workflow, gdy DEV wstawi błędny link. CI wykryje problem, REV oceni poprawkę, a człowiek poprosi o jeszcze jedną zmianę.</p>  <div class="tabs" role="tablist"><button role="tab" id="t-ranch" aria-controls="v-ranch" aria-selected="true">Ranch</button><button role="tab" id="t-diagram" aria-controls="v-diagram" aria-selected="false" tabindex="-1">Diagram</button></div>
+<span class="over" data-en="Example · Software development">Przykład · Development</span><h2 data-en="From a code change to merge">Od zmiany w kodzie do merge’a</h2><p class="lead" data-en="Take the guest checkout form from the example plan. The developer adds a broken link, CI catches it, the reviewer checks the fix, and a human asks for one more change.">Weźmy formularz zakupów bez konta z przykładowego planu. DEV wstawia błędny link, CI wykrywa problem, REV ocenia poprawkę, a człowiek prosi o jeszcze jedną zmianę.</p>  <div class="tabs" role="tablist"><button role="tab" id="t-ranch" aria-controls="v-ranch" aria-selected="true">Ranch</button><button role="tab" id="t-diagram" aria-controls="v-diagram" aria-selected="false" tabindex="-1">Diagram</button></div>
   <div id="views" class="views"><div class="view" id="v-ranch" role="tabpanel" aria-labelledby="t-ranch"><div class="road"><img src="img/road.jpg" width="1280" height="575" alt="Pixel art: a night road past a cabin, an arch with a red and a green lamp and a lookout tower, up to a closed gate, with a side path back to the cabin">
     <svg viewBox="0 24 1024 460" aria-hidden="true"><circle id="lr" cx="377" cy="146" r="17"/><circle id="lg" cx="423" cy="158" r="17"/>
       <path id="p-in" d="M-40 232L110 246"/><path id="p-go" d="M110 246C210 256 300 272 405 290"/><path id="p-back" d="M405 290C385 345 350 378 280 378C200 375 140 330 122 285C116 268 112 258 110 246"/><path id="p-out" d="M405 290C470 300 540 312 600 322C640 330 665 336 700 346"/><path id="p-gate" d="M600 322C700 340 780 350 850 356"/>
@@ -342,12 +397,12 @@ footer .in{flex-wrap:wrap;gap:18px}
   <div class="view off" id="v-diagram" role="tabpanel" aria-labelledby="t-diagram"><svg id="g" class="dg" role="img" aria-label="Workflow diagram: order, DEV, CI, REV, human, with a fix loop and an arbiter"></svg></div></div>
 <div class="deck" id="deck">
 <div class="readout"><div class="caption"><small id="count"></small><div id="say" aria-live="polite" aria-atomic="true"></div></div>
-<div class="transport"><button id="prev" aria-label="Poprzedni krok" title="Poprzedni krok"><svg viewBox="0 0 24 24"><path d="M5 5h2v14H5zM19 5 8 12l11 7z"/></svg></button><button id="play">Odtwórz</button><button id="next" aria-label="Następny krok" title="Następny krok"><svg viewBox="0 0 24 24"><path d="M17 5h2v14h-2zM5 5l11 7-11 7z"/></svg></button></div></div>
-<div class="tracks" id="tl" role="group" aria-label="Wybierz etap"></div></div>
-<p class="note">Tempo jest umowne. Rakieta pokazuje możliwe wdrożenie po scaleniu. Sprawdzony przebieg kończy się na merge’u i zamknięciu zgłoszenia.</p>
-<div class="answers"><details><summary>Co ze zgodą recenzenta po nowym commicie?</summary><p>Werdykt zostaje w historii przy poprzednim SHA. Silnik porównuje identyfikatory wersji. Nowy commit przechodzi własne CI i recenzję, nawet jeśli zmieniła się tylko jedna linijka.</p></details><details><summary>Dlaczego poprawka wraca do tej samej DEV?</summary><p>W jej sesji zostały wcześniejsze próby, wyniki testów i powody wyboru rozwiązania. Formalne <code>Request changes</code> wznawia pracę autorki. Zwykły komentarz dostarcza kontekstu.</p></details><details><summary>Co, jeśli ktoś scali PR w trakcie poprawki?</summary><p>Po otrzymaniu informacji o merge’u Ranch Foreman kończy zadanie. Spóźniona odpowiedź DEV nie otwiera kolejnej recenzji. Uprawnienia do scalania i wymagane zgody wynikają z reguł repozytorium.</p></details></div></div></section>
+<div class="transport"><button id="prev" aria-label="Poprzedni krok" data-en-aria-label="Previous step" title="Poprzedni krok" data-en-title="Previous step"><svg viewBox="0 0 24 24"><path d="M5 5h2v14H5zM19 5 8 12l11 7z"/></svg></button><button id="play"><span data-en="Play">Odtwórz</span></button><button id="next" aria-label="Następny krok" data-en-aria-label="Next step" title="Następny krok" data-en-title="Next step"><svg viewBox="0 0 24 24"><path d="M17 5h2v14h-2zM5 5l11 7-11 7z"/></svg></button></div></div>
+<div class="tracks" id="tl" role="group" aria-label="Wybierz etap" data-en-aria-label="Choose a step"></div></div>
+<p class="note" data-en="Playback timing is illustrative. The rocket shows a possible deployment after merge. The tested run ends when the pull request is merged and the issue is closed.">Tempo jest umowne. Rakieta pokazuje możliwe wdrożenie po scaleniu. Sprawdzony przebieg kończy się na merge’u i zamknięciu zgłoszenia.</p>
+<div class="answers"><details><summary data-en="What happens to the approval after a new commit?">Co ze zgodą recenzenta po nowym commicie?</summary><p data-en="The verdict stays in the history for the previous commit SHA. The engine compares commit IDs. Even a one-line change gets its own CI run and review.">Werdykt zostaje w historii przy poprzednim SHA. Silnik porównuje identyfikatory wersji. Nowy commit przechodzi własne CI i recenzję, nawet jeśli zmieniła się tylko jedna linijka.</p></details><details><summary data-en="Why does the fix go back to the same developer?">Dlaczego poprawka wraca do tej samej DEV?</summary><p data-en="The original session has the earlier attempts, test results and reasons behind the implementation. A formal &lt;code&gt;Request changes&lt;/code&gt; review sends the work back to the author. A regular comment provides context.">W jej sesji zostały wcześniejsze próby, wyniki testów i powody wyboru rozwiązania. Formalne <code>Request changes</code> wznawia pracę autorki. Zwykły komentarz dostarcza kontekstu.</p></details><details><summary data-en="What if someone merges the PR while the developer is still fixing it?">Co, jeśli ktoś scali PR w trakcie poprawki?</summary><p data-en="Once Ranch Foreman learns of the merge, it closes the task. A late reply from the developer cannot trigger another review. Repository rules determine who can merge and which approvals are required.">Po otrzymaniu informacji o merge’u Ranch Foreman kończy zadanie. Spóźniona odpowiedź DEV nie otwiera kolejnej recenzji. Uprawnienia do scalania i wymagane zgody wynikają z reguł repozytorium.</p></details></div></div></section>
 <section class="band" id="beyond"><div class="in">
-<span class="over">Przykład · koncepcja</span><h2>A jeśli wynikiem nie jest kod?</h2><p class="lead">„Poinformuj klientów o zakupach bez konta”. Z tej samej potrzeby może powstać cały zestaw na premierę. Autor, grafik i producent przekazują sobie materiały, a krytyk odsyła do poprawy tylko ilustrację.</p>  <div class="tabs" role="tablist"><button role="tab" id="kt-ranch" aria-controls="kv-ranch" aria-selected="true">Ranch</button><button role="tab" id="kt-diagram" aria-controls="kv-diagram" aria-selected="false" tabindex="-1">Diagram</button></div>
+<span class="over" data-en="Example · Concept">Przykład · koncepcja</span><h2 data-en="What could a launch workflow look like?">Jak mógłby wyglądać workflow kampanii?</h2><p class="lead" data-en="“Tell customers about guest checkout.” This Goal could call for a full launch kit. The writer, designer and producer hand work off to one another, and the critic sends back just the illustration for revision.">„Poinformuj klientów o zakupach bez konta”. Do tego Goal można zaplanować zestaw materiałów na premierę. Autor, grafik i producent przekazują sobie wyniki pracy, a krytyk odsyła do poprawy tylko ilustrację.</p>  <div class="tabs" role="tablist"><button role="tab" id="kt-ranch" aria-controls="kv-ranch" aria-selected="true">Ranch</button><button role="tab" id="kt-diagram" aria-controls="kv-diagram" aria-selected="false" tabindex="-1">Diagram</button></div>
   <div class="views" id="k-views"><div class="view" id="kv-ranch" role="tabpanel" aria-labelledby="kt-ranch"><div class="road" id="k-road"><img src="img/kit.jpg" width="1280" height="600" alt="Pixel art: a night road past a writer’s hut, a painter’s easel, a film stage and a lookout tower, up to a gate with a mailbox">
     <svg viewBox="0 9.6 1024 480" aria-hidden="true"><path id="k-main" d="M-30 262L120 290C190 304 250 304 325 310C400 318 460 324 540 328C600 332 660 334 715 334C780 332 830 328 880 330"/><path id="k-loop" d="M715 334C690 350 690 420 600 428C500 430 420 415 385 380C365 355 350 330 325 310"/>
       <clipPath id="k-layers"><rect x="-44" width="88"/></clipPath><g class="sg" id="k-signs"></g><g id="k-capies"></g><g id="k-parcel"><rect x="-11" y="-22" width="22" height="20" fill="#f2a154"/><rect x="-11" y="-14" width="22" height="4" fill="#a85c1e"/><rect x="-3" y="-22" width="6" height="20" fill="#ffd9a3"/></g>
@@ -356,36 +411,37 @@ footer .in{flex-wrap:wrap;gap:18px}
   <div class="view off" id="kv-diagram" role="tabpanel" aria-labelledby="kt-diagram"><svg id="k-g" class="dg" role="img" aria-label="Workflow diagram: order, writer, artist, producer, critic, human, YouTube, Instagram, newsletter, with ways back to the artist and the writer"></svg></div></div>
 <div class="deck" id="k-deck">
 <div class="readout"><div class="caption"><small id="k-count"></small><div id="k-say" aria-live="polite" aria-atomic="true"></div></div>
-<div class="transport"><button id="k-prev" aria-label="Poprzedni krok" title="Poprzedni krok"><svg viewBox="0 0 24 24"><path d="M5 5h2v14H5zM19 5 8 12l11 7z"/></svg></button><button id="k-play">Odtwórz</button><button id="k-next" aria-label="Następny krok" title="Następny krok"><svg viewBox="0 0 24 24"><path d="M17 5h2v14h-2zM5 5l11 7-11 7z"/></svg></button></div></div>
-<div class="tracks" id="k-tl" role="group" aria-label="Wybierz etap"></div></div>
+<div class="transport"><button id="k-prev" aria-label="Poprzedni krok" data-en-aria-label="Previous step" title="Poprzedni krok" data-en-title="Previous step"><svg viewBox="0 0 24 24"><path d="M5 5h2v14H5zM19 5 8 12l11 7z"/></svg></button><button id="k-play"><span data-en="Play">Odtwórz</span></button><button id="k-next" aria-label="Następny krok" data-en-aria-label="Next step" title="Następny krok" data-en-title="Next step"><svg viewBox="0 0 24 24"><path d="M17 5h2v14h-2zM5 5l11 7-11 7z"/></svg></button></div></div>
+<div class="tracks" id="k-tl" role="group" aria-label="Wybierz etap" data-en-aria-label="Choose a step"></div></div>
 <div class="arts" id="k-arts"></div>
-  <p class="note">A simulation of an idea. Files and media need agents that can make them, and blocks such as YouTube, Instagram or email, which plugins could add. Texts already get written and reviewed this way. <i class="st st-on">works</i></p>
+  <p class="note" data-en="This example is a simulation. Media production needs agents with the right tools. Publishing to YouTube, Instagram or a newsletter would require dedicated workflow blocks. Writing and reviewing text already works. &lt;i class=&quot;st st-on&quot;&gt;works&lt;/i&gt;">To symulacja pomysłu. Tworzenie multimediów wymaga odpowiednich wykonawców, a publikacja w YouTube, na Instagramie lub w newsletterze wymagałaby osobnych klocków. Pisanie i recenzowanie tekstu już działa. <i class="st st-on">works</i></p>
 </div></section>
-<section class="band" id="back"><div class="in"><span class="over">Integracje</span><h2>Masz już tablicę, Git i własne narzędzia?</h2><p class="lead">Tablica dostarcza potrzeby i odbiera postęp. Dostawca Git przekazuje stan pull requestów, recenzji i testów. Adapter harnessu uruchamia agenta oraz przekazuje pytania, wyniki i koszty. Każda integracja ma osobne zadanie.</p>  <div class="plugs">
+<section class="band" id="back"><div class="in"><span class="over" data-en="Integrations">Integracje</span><h2 data-en="Already using a board, Git and your own tools?">Masz już tablicę, Git i własne narzędzia?</h2><p class="lead" data-en="An intake source supplies Goals. A Git connector makes pull request, review and check status available to workflows. A harness adapter starts agent sessions and relays their questions, results and usage costs.">Źródło zgłoszeń dostarcza cele (Goals). Konektor Git udostępnia workflow stan pull requestów, recenzji i testów. Adapter harnessu uruchamia sesje agentów oraz przekazuje ich pytania, wyniki i informacje o kosztach.</p>  <div class="plugs">
   <p class="key"><i class="st st-on">works</i> <i class="st st-plan">planned</i> <i class="st st-idea">idea</i></p>
   <div class="strip"><b>Ranch Core</b><span>rules, workflows, state</span></div>
   <div id="slots"></div>
   </div>
-<div class="answers"><details><summary>Po co w Capy Ranch osobna tablica?</summary><p>Jedno zgłoszenie w Linearze może oznaczać trzy zadania w różnych stanach. Ranch Core zapisuje historię każdego zadania i podjętych decyzji. Integracja z Linearem przekazuje postęp całej potrzeby.</p></details><details><summary>Czy trzeba podłączać Lineara i GitHuba?</summary><p>Potrzebę i zadania możesz dodać bezpośrednio w Backstage. Linear służy do pobierania zgłoszeń i odsyłania postępu. Workflow pisania i recenzji tekstu może działać bez repozytorium.</p></details><details><summary>Czy podłączę Codex lub Claude Code?</summary><p>Obecnie działa adapter OpenCode. Integracje z Codex i Claude Code są planowane. Adapter odpowiada za uruchomienie sesji, przekazanie zdarzeń i odpowiedzi oraz raportowanie kosztów.</p></details></div></div></section>
+<div class="answers"><details><summary data-en="Why does Capy Ranch have its own board?">Po co w Capy Ranch osobna tablica?</summary><p data-en="One issue can become a Goal with three tasks at different stages. Ranch Core records status, history and decisions for the Goal and its tasks.">Jedno zgłoszenie może stać się celem (Goal) z trzema zadaniami w różnych stanach. Ranch Core zapisuje stan, historię oraz decyzje na poziomie celu i zadań.</p></details><details><summary data-en="Do I need to connect Linear and GitHub?">Czy trzeba podłączać Lineara i GitHuba?</summary><p data-en="You can add a Goal and tasks directly in Backstage. A workflow for writing and reviewing text can run without a repository.">Goal i zadania możesz dodać bezpośrednio w Backstage. Workflow pisania i recenzowania tekstu może działać bez repozytorium.</p></details><details><summary data-en="Can I connect Codex or Claude Code?">Czy podłączę Codex lub Claude Code?</summary><p data-en="The OpenCode adapter is working today. Direct integrations with Codex and Claude Code are under consideration. The adapter starts sessions and relays events, replies and usage costs.">Obecnie działa adapter OpenCode. Bezpośrednie integracje z Codex i Claude Code są rozważane. Adapter uruchamia sesję oraz przekazuje zdarzenia, odpowiedzi i informacje o kosztach.</p></details></div></div></section>
 <section class="band" id="limits"><div class="in">
-<h2>Co się stanie, gdy zostawisz agentów na noc?</h2><p class="lead">Długa kompilacja, milcząca sesja i pętla kosztownych poprawek wymagają różnych reakcji. W workflow ustawiasz limity dla poszczególnych kroków.</p>  <div class="fuses"><div><h3>Time</h3><i class="fuse"></i><dl><dt>15 minutes</dt><dd>of silence end the attempt. The same Capy tries once more, then we ask a human.</dd><dt>2 hours</dt><dd>of work in one attempt. Waiting for you or for a model limit doesn’t count.</dd></dl></div><div><h3>Money</h3><i class="fuse"></i><dl><dt>Your budget</dt><dd>in dollars or tokens. There is no limit until you set one.</dd><dt>One pool</dt><dd>for all rounds of a block, so a loop doesn’t get a new one each time.</dd></dl></div><div><h3>Loops</h3><i class="fuse"></i><dl><dt>2 fixes</dt><dd>of red CI and 3 rejections in the development workflow. Then a human or the arbiter steps in.</dd><dt>10 passes</dt><dd>through any block, in case somebody drew a loop by mistake.</dd></dl></div></div>
+<h2 data-en="What happens if you leave the agents running overnight?">Co się stanie, gdy zostawisz agentów na noc?</h2><p class="lead" data-en="A long build, an unresponsive session and a costly revision loop each call for a different response. You can set limits for individual workflow steps.">Długa kompilacja, milcząca sesja i pętla kosztownych poprawek wymagają różnych reakcji. W workflow ustawiasz limity dla poszczególnych kroków.</p>  <div class="fuses"><div><h3>Time</h3><i class="fuse"></i><dl><dt>15 minutes</dt><dd>of silence end the attempt. The same Capy tries once more, then we ask a human.</dd><dt>2 hours</dt><dd>of work in one attempt. Waiting for you or for a model limit doesn’t count.</dd></dl></div><div><h3>Money</h3><i class="fuse"></i><dl><dt>Your budget</dt><dd>in dollars or tokens. There is no limit until you set one.</dd><dt>One pool</dt><dd>for all rounds of a block, so a loop doesn’t get a new one each time.</dd></dl></div><div><h3>Loops</h3><i class="fuse"></i><dl><dt>2 fixes</dt><dd>of red CI and 3 rejections in the development workflow. Then a human or the arbiter steps in.</dd><dt>10 passes</dt><dd>through any block, in case somebody drew a loop by mistake.</dd></dl></div></div>
   <p class="blown">Sometimes a second try or the arbiter is enough. When it isn’t, the task waits in your Inbox with the reason, and you decide what next.</p>
-<div class="answers"><details><summary>Czy każda poprawka odnawia budżet?</summary><p>Wszystkie powroty do tego samego kroku korzystają ze wspólnej puli. Limit ustawiasz w dolarach albo tokenach. Bez konfiguracji nie ma pułapu wydatków.</p></details><details><summary>Czy oczekiwanie na człowieka zużywa czas próby?</summary><p>Czekanie na odpowiedź lub odnowienie limitu modelu jest wyłączone z czasu aktywnej pracy. Osobno runner wykrywa ciszę w sesji, która powinna właśnie pracować.</p></details></div></div></section>
-<section class="band" id="herd"><div class="in"><span class="over">Wykonawcy</span><h2>Rola, stado i jedna konkretna Capy</h2><p class="lead">Workflow prosi o rolę, np. programistę. Stado (Capy Herd) to konfiguracja tej roli na jednej maszynie, z określonym modelem, harnessem i limitami. Capy to agent powołany do jednej roli przy jednym zadaniu.</p>  <div class="roles"><article class="dev"><div class="who"><img class="px" src="img/idle.png" alt=""><b class="tagr">DEV</b></div><h3>Developer</h3><i class="st st-on">works</i><p>Writes the code and fixes it. It may disagree with a comment if it explains why.</p></article><article class="rev"><div class="who"><img class="px" src="img/idle.png" alt=""><b class="tagr">REV</b></div><h3>Reviewer</h3><i class="st st-on">works</i><p>Judges the change in its own session, possibly with another model.</p></article><article class="arb"><div class="who"><img class="px" src="img/idle.png" alt=""><b class="tagr">ARB</b></div><h3>Arbiter</h3><i class="st st-on">works</i><p>Settles disputes between the developer and the reviewer. So far only in tests.</p></article><article class="own"><div class="who"><img class="px" src="img/idle.png" alt=""><b class="tagr">+</b></div><h3>Your own role</h3><i class="st st-plan">planned</i><p>Security, documentation, design, marketing: whatever your work needs.</p></article></div>
+<div class="answers"><details><summary data-en="Does every revision reset the budget?">Czy każda poprawka odnawia budżet?</summary><p data-en="Every pass through the same step draws from the same budget. You can set it in dollars or tokens. A spending cap applies once you configure one.">Wszystkie powroty do tego samego kroku korzystają ze wspólnej puli. Limit ustawiasz w dolarach albo tokenach. Bez konfiguracji nie ma pułapu wydatków.</p></details><details><summary data-en="Does waiting for a human count against the time limit?">Czy oczekiwanie na człowieka zużywa czas próby?</summary><p data-en="Waiting for a reply or for the model quota to reset is excluded from active work time. The runner separately watches for silence when the session is expected to be working.">Czekanie na odpowiedź lub odnowienie limitu modelu jest wyłączone z czasu aktywnej pracy. Osobno runner wykrywa ciszę w sesji, która powinna właśnie pracować.</p></details></div></div></section>
+<section class="band" id="herd"><div class="in"><span class="over" data-en="Agents">Wykonawcy</span><h2 data-en="Roles, herds and individual Capies">Rola, stado i jedna konkretna Capy</h2><p class="lead" data-en="A workflow requests a role, such as developer. A Capy Herd is one role configured on a host with a harness, a model and resource limits. A Capy is an agent assigned to a specific task in that role.">Workflow wskazuje rolę, np. programistę. Stado (Capy Herd) to konfiguracja jednej roli na danym hoście z określonym harnessem, modelem i limitami. Capy to agent powołany w tej roli do konkretnego zadania.</p>  <div class="roles"><article class="dev"><div class="who"><img class="px" src="img/idle.png" alt=""><b class="tagr">DEV</b></div><h3>Developer</h3><i class="st st-on">works</i><p>Writes the code and fixes it. It may disagree with a comment if it explains why.</p></article><article class="rev"><div class="who"><img class="px" src="img/idle.png" alt=""><b class="tagr">REV</b></div><h3>Reviewer</h3><i class="st st-on">works</i><p>Judges the change in its own session, possibly with another model.</p></article><article class="arb"><div class="who"><img class="px" src="img/idle.png" alt=""><b class="tagr">ARB</b></div><h3>Arbiter</h3><i class="st st-on">works</i><p>Settles disputes between the developer and the reviewer. So far only in tests.</p></article><article class="own"><div class="who"><img class="px" src="img/idle.png" alt=""><b class="tagr">+</b></div><h3>Your own role</h3><i class="st st-plan">planned</i><p>Security, documentation, design, marketing: whatever your work needs.</p></article></div>
   <div class="herdbox">
     <div><h3>Capy Herd: a role with a setup</h3><p>A specialised herd on one host. Every Capy comes from such a herd.</p></div>
     <div class="set"><div><i class="st st-on">works</i><ul class="parts"><li><b>Engine</b> harness and model</li><li><b>Places</b> how many Capies at once</li></ul></div><div><i class="st st-plan">planned</i><ul class="parts"><li><b>Personality</b> system prompt</li><li><b>Knowledge</b> skills and documents</li><li><b>Abilities</b> MCP and tools</li></ul></div>
     <p>For now the last three come from the harness on the host.</p></div>
   </div>
-  <div class="ask"><div><h3><span>How a Capy comes to life</span> <i class="st st-on">works</i></h3><p>Any host with the right herd and a free place can take the work. To grow, you add a machine.</p></div><div class="flow" id="bornflow"></div></div>
+  <div class="ask"><div><h3><span>How a Capy comes to life</span> <i class="st st-on">works</i></h3><p data-en="The runner advertises open slots in a herd. Ranch Foreman matches a ready task to the herd’s role, and the runner starts the Capy’s session.">Runner zgłasza wolne miejsca dla stada. Ranch Foreman dobiera do roli stada gotowe zadanie, a runner uruchamia sesję Capy.</p></div><div class="flow" id="bornflow"></div></div>
   <div class="more">
-    <div><h3><span>Ranch Planner</span> <i class="st st-on">works</i></h3><p>Splits needs into tasks and knows what is already on the board. For now it comes from the arbiter’s herd.</p></div>
-    <div><h3>Ranch Foreman</h3><p>Koordynuje wykonanie planu w Ranch Core. Sprawdza gotowość zadań, przydziela pracę stadom i zapisuje decyzje na tablicy.</p></div>
+    <div><h3><span>Ranch Planner</span> <i class="st st-on">works</i></h3><p data-en="Today it runs as a Planning task within the same Goal. It proposes tasks, dependencies and workflows.">Dziś działa jako zadanie Planning w tym samym Goal. Proponuje zadania, ich zależności i workflow.</p></div>
+    <div><h3>Ranch Foreman</h3><p data-en="It applies fixed rules to check dependencies, assign work to available herds and record decisions in Ranch Core. Changes to the plan reach the board through Foreman.">Według stałych reguł sprawdza zależności, przydziela zadania dostępnym stadom i zapisuje decyzje w Ranch Core. To tędy trafiają na tablicę zmiany planu.</p></div>
     <div><h3>Human</h3><p>Sets the goal, approves the plan, merges, answers. Whatever waits for a human lands in an Inbox that can’t be muted.</p></div>
   </div>
 
-<div class="duet"><article><h3>Ile Capy może należeć do stada?</h3><p><code>maxCapies = 4</code> pozwala na cztery otwarte przypisania. Capy czekająca na Twoją odpowiedź zachowuje swoje miejsce i sesję.</p></article><article><h3>Ile może pracować jednocześnie?</h3><p>Przy <code>maxConcurrency = 2</code> stado wykonuje równocześnie najwyżej dwie prace. Pozostałe Capy mogą wrócić do swoich zadań, gdy zwolnią się zasoby.</p></article></div>
-<div class="answers"><details><summary>Po co osobna sesja dla REV?</summary><p>Recenzent dostaje zmianę do oceny bez całej historii rozumowania autora. Może korzystać z innego modelu. Osobna sesja ogranicza wspólny kontekst, choć obaj agenci wciąż mogą przeoczyć ten sam błąd.</p></details><details><summary>Czy DEV może odmówić poprawki?</summary><p>Tak, z uzasadnieniem. Przykładowo ponowienie płatności po timeoutcie mogłoby obciążyć klienta dwa razy. Po trzecim żądaniu zmian przez REV spór trafia do arbitra. Arbiter ma dostęp tylko do odczytu i musi uzasadnić werdykt. Ten mechanizm przeszedł na razie testy.</p></details><details><summary>Czy to ten sam limit co liczba uruchomionych workflow?</summary><p>To niezależne limity. Zadanie gotowe do startu może czekać na miejsce dla workflow. Działający już workflow może z kolei czekać na wolnego wykonawcę w stadzie.</p></details></div></div></section>
+<div class="duet"><article><h3 data-en="How many Capies can a herd have?">Ile Capy może należeć do stada?</h3><p data-en="&lt;code&gt;maxCapies = 4&lt;/code&gt; allows four open assignments. A Capy waiting for your reply keeps its assignment slot and session."><code>maxCapies = 4</code> pozwala na cztery otwarte przypisania. Capy czekająca na Twoją odpowiedź zachowuje swoje miejsce i sesję.</p></article><article><h3 data-en="How many can work at once?">Ile może pracować jednocześnie?</h3><p data-en="With &lt;code&gt;maxConcurrency = 2&lt;/code&gt;, the runner has two slots for active executions in the herd. The harness can briefly exceed that limit when it resumes after a human reply.">Przy <code>maxConcurrency = 2</code> runner ma dwa miejsca na aktywne wykonania w stadzie. Wznowienie przez harness po odpowiedzi człowieka może chwilowo przekroczyć ten limit.</p></article></div>
+<div class="answers"><details><summary data-en="Why does the reviewer have a separate session?">Po co osobna sesja dla REV?</summary><p data-en="The reviewer sees the change without the author’s full reasoning history and can use a different model. A separate session limits shared context, although both agents can still miss the same bug.">Recenzent dostaje zmianę do oceny bez całej historii rozumowania autora. Może korzystać z innego modelu. Osobna sesja ogranicza wspólny kontekst, choć obaj agenci wciąż mogą przeoczyć ten sam błąd.</p></details><details><summary data-en="Can the developer decline a requested change?">Czy DEV może odmówić poprawki?</summary><p data-en="Yes, if it explains why. For example, retrying a payment after a timeout could charge the customer twice. After a third formal request for changes from the reviewer, the arbiter takes the dispute. The arbiter has read-only access and must explain its verdict. This has been tested.">Tak, z uzasadnieniem. Przykładowo ponowienie płatności po timeoutcie mogłoby obciążyć klienta dwa razy. Po trzecim żądaniu zmian przez REV spór trafia do arbitra. Arbiter ma dostęp tylko do odczytu i musi uzasadnić werdykt. Ten mechanizm przeszedł na razie testy.</p></details><details><summary data-en="Is that the same as the workflow concurrency limit?">Czy to ten sam limit co liczba uruchomionych workflow?</summary><p data-en="The limits are independent. A ready task may wait for a workflow slot. A running workflow may wait for a free agent in a herd.">To niezależne limity. Zadanie gotowe do startu może czekać na miejsce dla workflow. Działający już workflow może z kolei czekać na wolnego wykonawcę w stadzie.</p></details><details><summary data-en="How do herd tags differ from roles?">Czym tagi stada różnią się od roli?</summary><p data-en="A role identifies the type of work. The runner detects host capabilities such as the operating system and available tools. You set tags manually on a host or herd. Each herd inherits its host’s tags and can add its own, such as junior-dev. Scheduling by tag is planned.">Rola określa rodzaj pracy. Runner wykrywa cechy hosta (capabilities), np. system operacyjny i dostępne narzędzia. Tagi ustawiasz ręcznie na hoście lub w stadzie. Stado dziedziczy tagi hosta i może mieć własne, np. junior-dev. Dobór wykonawcy po tagach jest w planie.</p></details><details><summary data-en="How will Capies ask for an answer or more work?">Jak Capy ma poprosić o odpowiedź lub dodatkowe zadanie?</summary><p data-en="&lt;strong&gt;Planned.&lt;/strong&gt; A Capy would use &lt;code&gt;capy.ask&lt;/code&gt; to ask about something like a field name and &lt;code&gt;capy.request_task&lt;/code&gt; to request a separate deliverable, such as an API contract change. Planner would evaluate requests. Foreman would check dependencies and permissions, route questions and apply approved plan changes. A question could go to a person, an active Capy or a task awaiting assignment. Foreman would reject a route that creates a circular wait."><strong>Planowane.</strong> <code>capy.ask</code> ma służyć do pytań, np. o nazwę pola. <code>capy.request_task</code> ma zgłaszać potrzebę osobnego wyniku, np. zmiany kontraktu API. Planner ma oceniać wnioski, a Foreman sprawdzać zależności i uprawnienia, kierować pytania i wprowadzać zatwierdzone zmiany planu. Pytanie mogłoby trafić do człowieka, aktywnej Capy lub zadania czekającego na wykonawcę. Foreman miałby odrzucać przekazania prowadzące do wzajemnego oczekiwania.</p></details><details><summary data-en="What will Planner do after drafting the plan?">Co zrobi Planner po przygotowaniu planu?</summary><p data-en="&lt;strong&gt;Planned.&lt;/strong&gt; Each Goal would have one Planner through closure. After planning, its session would go idle and free up an execution slot. A question or request could wake that Planner. When the tasks are done, Planner would check the combined result and propose follow-up work or recommend closing the Goal. Reopening the Goal would resume the session or restore context from Core."><strong>Planowane.</strong> Jeden Planner ma opiekować się Goal aż do zamknięcia. Po planowaniu uśpi sesję i zwolni miejsce wykonawcze. Pytanie lub wniosek wybudzi tę samą rolę. Gdy zadania się skończą, Planner oceni ich łączny wynik i zaproponuje domknięcie braków albo zamknięcie celu. Po ponownym otwarciu Goal Ranch ma wznowić sesję lub odtworzyć kontekst z Core.</p></details></div></div></section>
+
 <section class="band" id="under"><div class="in">
   <h2><span>Under the hood</span> <i class="st st-on">works</i></h2>
   <p class="lead">Decisions live in one place, work happens on separate machines. After every event the engine looks at the whole state of the task again.</p>
@@ -403,367 +459,292 @@ footer .in{flex-wrap:wrap;gap:18px}
   </div>
   <div class="ask"><div><h3>How a question reaches you</h3><p>A Capy can ask at any moment. You don’t have to watch its session: the answer goes back to the same one.</p></div><div class="flow" id="askflow"></div></div>
 
-<div class="life"><h3>Od wolnego miejsca do gotowej sesji</h3><ol>
-<li><strong>Runner zgłasza miejsca</strong>Runner raportuje dostępność każdego stada na hoście. Ranch Foreman dobiera pracę według roli i rezerwuje miejsce.</li>
-<li><strong>Przydział · 10 s</strong>Ranch Foreman nadaje Capy imię i identyfikator. Runner potwierdza odbiór i zapisuje przydział w lokalnym dzienniku.</li>
-<li><strong>Provisioning · do 10 min</strong>Runner przygotowuje katalog, w razie potrzeby klonuje repozytorium i uruchamia sesję. Status <code>busy</code> potwierdza start.</li>
-<li><strong>Praca i powroty</strong>Capy wykonuje krok, czeka na decyzję lub wraca do poprawek. Po zakończeniu przypisania przechodzi w <code>retired</code> i zwalnia miejsce.</li>
+<div class="life"><h3 data-en="From an open slot to a running session">Od wolnego miejsca do gotowej sesji</h3><ol>
+<li><strong data-en="The runner reports available slots">Runner zgłasza wolne miejsca</strong><span data-en="The runner reports availability for each herd on the host. The Ranch Foreman matches the task to a role and reserves an open slot.">Runner raportuje dostępność każdego stada na hoście. Ranch Foreman dopasowuje zadanie do roli i rezerwuje wolne miejsce.</span></li>
+<li><strong data-en="Assignment · 10 seconds">Przydział · 10 s</strong><span data-en="The Ranch Foreman gives the Capy a name and ID. The runner acknowledges receipt and records the assignment in its local journal.">Ranch Foreman nadaje Capy imię i identyfikator. Runner potwierdza odbiór i zapisuje przydział w lokalnym dzienniku.</span></li>
+<li><strong data-en="Session setup · up to 10 minutes by default">Przygotowanie sesji · domyślnie do 10 min</strong><span data-en="The runner prepares the workspace, clones the repository if needed, and starts the session. The &lt;code&gt;busy&lt;/code&gt; status confirms it has started.">Runner przygotowuje katalog, w razie potrzeby klonuje repozytorium i uruchamia sesję. Status <code>busy</code> potwierdza start.</span></li>
+<li><strong data-en="Work and revisions">Praca i powroty</strong><span data-en="A Capy runs a step, waits for a decision, or returns to make revisions. When the assignment ends, it moves to &lt;code&gt;retired&lt;/code&gt; and frees the slot.">Capy wykonuje krok, czeka na decyzję lub wraca do poprawek. Po zakończeniu przypisania przechodzi w <code>retired</code> i zwalnia miejsce.</span></li>
 </ol></div>
-<div class="answers"><details><summary>Dlaczego to runner zgłasza wolne miejsca?</summary><p>Runner wie, ile sesji naprawdę może uruchomić. Centrala ma tylko ostatni raport. Dlatego runner zgłasza dostępność, a Ranch Foreman wybiera pasującą pracę. Wychodzące połączenie pozwala też uruchomić host za NAT-em.</p></details><details><summary>Po co dwa limity przy starcie?</summary><p>Na potwierdzenie odbioru wystarczy 10 sekund. Przygotowanie środowiska może potrwać znacznie dłużej, więc drugi limit domyślnie wynosi 600 sekund i można go zmienić. Odmowa lub timeout kończy przypisanie, a krok wraca do kolejki.</p></details><details><summary>Co, jeśli odpowiedź centrali zginie po drodze?</summary><p>Ranch Foreman ponawia przydział z tym samym identyfikatorem. Runner może rozpoznać go w lokalnym dzienniku i uniknąć uruchomienia drugiej sesji dla tego samego przydziału.</p></details></div>  <div class="tree">
+<div class="answers"><details><summary data-en="Why does the runner report available slots?">Dlaczego to runner zgłasza wolne miejsca?</summary><p data-en="The runner knows how many sessions it can start. The central service works from the latest report. The runner reports availability and the Ranch Foreman picks matching work. The runner opens the connection, so the host can sit behind NAT.">Runner wie, ile sesji naprawdę może uruchomić. Centrala ma tylko ostatni raport. Dlatego runner zgłasza dostępność, a Ranch Foreman wybiera pasującą pracę. Wychodzące połączenie pozwala też uruchomić host za NAT-em.</p></details><details><summary data-en="Why are there two timeouts at startup?">Po co dwa limity przy starcie?</summary><p data-en="The runner has 10 seconds to acknowledge receipt. Setting up the environment can take longer. The second timeout defaults to 600 seconds and is configurable. If the assignment is declined or times out, the step returns to the queue.">Na potwierdzenie odbioru wystarczy 10 sekund. Przygotowanie środowiska może potrwać znacznie dłużej, więc drugi limit domyślnie wynosi 600 sekund i można go zmienić. Odmowa lub timeout kończy przypisanie, a krok wraca do kolejki.</p></details><details><summary data-en="What if an assignment message is lost?">Co, jeśli wiadomość o przydziale zginie po drodze?</summary><p data-en="The Ranch Foreman retries with the same assignment ID. The runner can look it up in its local journal to avoid starting a second session.">Ranch Foreman ponawia przydział z tym samym identyfikatorem. Runner może rozpoznać go w lokalnym dzienniku i uniknąć uruchomienia drugiej sesji dla tego samego przydziału.</p></details></div>  <div class="tree">
     <h3>One ranch, many machines</h3>
     <p class="lead">Hosts offer their free places, and herds decide what kind of Capy is born there.</p>
-    <div class="top"><b>Capy Ranch</b><span>Ranch Core hands out the work</span></div>
+    <div class="top"><b>Capy Ranch</b><span>Ranch Foreman assigns the work</span></div>
     <div class="hosts"><div class="host"><h4>studio-mac</h4><p>a Mac on a desk</p><div class="hd dev"><p><b class="tagr">DEV</b> <span>small, fast model</span> <em class="tg">junior</em></p><div><img class="px" src="img/busy.png" alt="busy"><img class="px" src="img/idle.png" alt="idle"><i class="spot"></i></div></div><div class="hd rev"><p><b class="tagr">REV</b> <span>large model</span></p><div><img class="px" src="img/busy.png" alt="busy"><i class="spot"></i></div></div></div><div class="host"><h4>build-box</h4><p>a Linux server</p><div class="hd dev"><p><b class="tagr">DEV</b> <span>large model</span> <em class="tg">senior</em></p><div><img class="px" src="img/busy.png" alt="busy"><img class="px" src="img/busy.png" alt="busy"><img class="px" src="img/waiting-for-human.png" alt="waiting for human"></div></div><div class="hd arb"><p><b class="tagr">ARB</b> <span>large model</span></p><div><i class="spot"></i></div></div></div><div class="host"><h4>laptop</h4><p>at home, behind NAT</p><div class="hd rev"><p><b class="tagr">REV</b> <span>local model</span></p><div><img class="px" src="img/idle.png" alt="idle"><i class="spot"></i></div></div></div></div>
-    <p class="note">Each coloured label is a herd, each capybara a Capy with a task, and each empty frame a free place. Assigning work by the junior and senior tags is planned.</p>
+    <p class="note" data-en="Each colored row is a herd. Capybara icons show session states, and empty frames are available slots. The runner reports host capabilities such as tools found on PATH. Tags like junior and senior are set manually and herds inherit their host’s tags. Scheduling currently uses role and available capacity.">Każdy kolorowy wiersz to stado. Ikony kapibar pokazują stan sesji, a puste ramki oznaczają wolne miejsca. Runner raportuje możliwości hosta, np. narzędzia znalezione w PATH. Tagi takie jak junior i senior ustawia się ręcznie, a stada dziedziczą tagi hosta. Przydział pracy korzysta obecnie z roli i liczby wolnych miejsc.</p>
   </div>
 </div></section>
 <section class="band" id="app"><div class="in">
 
-<span class="over">Backstage · monitoring i kontrola</span><h2>Całe ranczo w jednym miejscu</h2><p class="lead">Na tablicy sprawdzisz zależności, w Replay odtworzysz przebieg, a w Inboxie odpowiesz agentowi. W widoku stad możesz wstrzymać przyjmowanie nowej pracy. To prawdziwe ekrany panelu z danymi fikcyjnej księgarni.</p>  <div class="tabs" role="tablist"><button role="tab" id="at-tasks" aria-controls="av-tasks" aria-selected="true">Board</button><button role="tab" id="at-big" aria-controls="av-big" aria-selected="false" tabindex=-1>Run of a task</button><button role="tab" id="at-workflows" aria-controls="av-workflows" aria-selected="false" tabindex=-1>Workflow</button><button role="tab" id="at-inbox" aria-controls="av-inbox" aria-selected="false" tabindex=-1>Inbox</button><button role="tab" id="at-herds" aria-controls="av-herds" aria-selected="false" tabindex=-1>Herds</button></div>
+<span class="over" data-en="Backstage · monitoring and controls">Backstage · monitoring i kontrola</span><h2 data-en="The whole ranch in one place">Całe ranczo w jednym miejscu</h2><p class="lead" data-en="Check dependencies on the board, play back a run in Replay, and answer an agent in Inbox. From Herds, you can pause new assignments. The screenshots are from an earlier version of Capy, using data from a fictional bookstore.">Na tablicy sprawdzisz zależności, w Replay odtworzysz przebieg, a w Inboxie odpowiesz agentowi. W widoku stad możesz wstrzymać przyjmowanie nowych zadań. Zrzuty przedstawiają wcześniejszą wersję Capy z danymi fikcyjnej księgarni.</p>  <div class="tabs" role="tablist"><button role="tab" id="at-tasks" aria-controls="av-tasks" aria-selected="true">Board</button><button role="tab" id="at-big" aria-controls="av-big" aria-selected="false" tabindex=-1>Run of a task</button><button role="tab" id="at-workflows" aria-controls="av-workflows" aria-selected="false" tabindex=-1>Workflow</button><button role="tab" id="at-inbox" aria-controls="av-inbox" aria-selected="false" tabindex=-1>Inbox</button><button role="tab" id="at-herds" aria-controls="av-herds" aria-selected="false" tabindex=-1>Herds</button></div>
   <figure id="av-tasks" role="tabpanel" aria-labelledby="at-tasks"><figcaption>Every task, what it waits for and on whom. You can see which Capy is at work and which one ran out of model quota.</figcaption><button class="shot"><img src="img/app-tasks.jpg" width="2688" height="1120" alt="Screenshot: Board"><span>Enlarge</span></button></figure>
   <figure id="av-big" role="tabpanel" aria-labelledby="at-big" hidden><figcaption>A finished task on its workflow. The numbers show how often the run passed each block, and Replay plays it back.</figcaption><button class="shot"><img src="img/app-big.jpg" width="2100" height="1344" alt="Screenshot: Run of a task" loading=lazy><span>Enlarge</span></button></figure>
   <figure id="av-workflows" role="tabpanel" aria-labelledby="at-workflows" hidden><figcaption>A loop without code: a writer, a critic and a condition that stops it after three rounds.</figcaption><button class="shot"><img src="img/app-workflows.jpg" width="1904" height="1204" alt="Screenshot: Workflow" loading=lazy><span>Enlarge</span></button></figure>
   <figure id="av-inbox" role="tabpanel" aria-labelledby="at-inbox" hidden><figcaption>Everything that needs a person: questions, pull requests, problems and results.</figcaption><button class="shot"><img src="img/app-inbox.jpg" width="1904" height="896" alt="Screenshot: Inbox" loading=lazy><span>Enlarge</span></button></figure>
   <figure id="av-herds" role="tabpanel" aria-labelledby="at-herds" hidden><figcaption>The machines, their herds and every Capy, with a switch that stops new work from coming in.</figcaption><button class="shot"><img src="img/app-herds.jpg" width="2184" height="1232" alt="Screenshot: Herds" loading=lazy><span>Enlarge</span></button></figure>
-  <div class="ask"><div><h3><span>From a need to the right repositories</span> <i class="st st-plan">planned</i></h3><p>The catalog tells the Ranch Planner which services a need concerns. Until then you name the repository.</p></div><div class="flow" id="catflow"></div></div>
-<div class="answers"><details><summary>Dlaczego Backstage zamiast osobnej aplikacji?</summary><p>Zespół korzystający z Backstage ma już katalog usług, właścicieli i dokumentację w TechDocs. Panel Capy Ranch działa w tym samym portalu. Dla zespołu bez Backstage oznacza to dodatkową usługę do uruchomienia.</p></details><details><summary>Czy muszę najpierw uzupełnić katalog?</summary><p>Możesz zacząć z pustym katalogiem i wskazać repozytorium ręcznie. Dobieranie usług do potrzeby na podstawie katalogu jest w planie.</p></details></div></div></section>
-<section class="band" id="now"><div class="in"><span class="over">Wyniki pilota · 25 grudnia 2026</span><h2>Co zostało sprawdzone?</h2><p class="lead">Jedno małe zgłoszenie z Lineara przeszło całą drogę do merge’a. Po scaleniu w niecałą minutę zamknęły się zadanie, potrzeba i zgłoszenie. Poniższe liczby dotyczą tej jednej próby.</p>  <div class="proof"><div><b>under 8 min</b><span>from an approved plan to a PR ready for a human</span></div><div><b>3 min</b><span>of that was waiting for CI</span></div><div><b>about 2.5¢</b><span>for everything, planning included</span></div></div>
+  <div class="ask"><div><h3><span data-en="From a goal to the right repositories">Od celu do właściwych repozytoriów</span> <i class="st st-plan">planned</i></h3><p data-en="The planned catalog integration will help the Ranch Planner identify which services a goal affects. You can already select a repository manually.">Integracja z katalogiem ma pomóc Ranch Plannerowi ustalić, których usług dotyczy cel. Repozytorium możesz już wskazać ręcznie.</p></div><div class="flow" id="catflow"></div></div>
+<div class="answers"><details><summary data-en="Why does Capy run in Backstage?">Dlaczego Capy działa w Backstage?</summary><p data-en="A team using Backstage already has a service catalog, ownership information, and TechDocs. Capy runs in the same portal. Teams that do not use Backstage need to run an additional service.">Zespół korzystający z Backstage ma już katalog usług, informacje o ich właścicielach i dokumentację w TechDocs. Capy działa w tym samym portalu. Zespół bez Backstage musi uruchomić dodatkową usługę.</p></details><details><summary data-en="Do I need to populate the catalog first?">Czy muszę najpierw uzupełnić katalog?</summary><p data-en="You can start with an empty catalog and select a repository manually. Matching a goal to services through the catalog is planned.">Możesz zacząć z pustym katalogiem i wskazać repozytorium ręcznie. Dobieranie usług do celu na podstawie katalogu jest w planie.</p></details></div></div></section>
+<section class="band" id="now"><div class="in"><span class="over" data-en="Pilot results · December 25, 2026">Wyniki pilota · 25 grudnia 2026</span><h2 data-en="What did the pilot test?">Co sprawdziliśmy w pilotażu?</h2><p class="lead" data-en="One small Linear issue made it all the way to merge. Within a minute of the merge, the task, goal, and issue had all closed. The figures below are from that single December pilot run.">Jedno małe zgłoszenie z Lineara przeszło całą drogę do scalenia. W niecałą minutę od scalenia zamknęły się zadanie, cel i zgłoszenie. Poniższe liczby dotyczą tej jednej grudniowej próby.</p>  <div class="proof"><div><b>under 8 min</b><span>from an approved plan to a PR ready for a human</span></div><div><b>3 min</b><span>of that was waiting for CI</span></div><div><b>about 2.5¢</b><span>for everything, planning included</span></div></div>
 
-<div class="maturity"><article><h3>W praktyce</h3><p>Planowanie, PR, CI, niezależna recenzja i aktualizacja Lineara. W osobnej próbie budżet zatrzymał pracę agenta.</p></article><article><h3>W testach</h3><p>Rozstrzyganie sporu DEV–REV przez arbitra oraz reakcje na przekroczenie limitów czasu. Czekają na sprawdzenie przy rzeczywistej pracy.</p></article><article><h3>W planie</h3><p>Większa potrzeba z zależnymi zadaniami i zmianą wymagań w trakcie pracy. Dalej dobór stada według specjalizacji oraz mocniejsza izolacja sesji.</p></article></div>
-<div class="answers"><details><summary>Co dokładnie mierzą te liczby?</summary><p>Czas biegnie od zatwierdzenia planu do gotowości PR-a do oceny przez człowieka. Obejmuje CI. Koszt modeli wyniósł 0,0255 USD razem z planowaniem. To pojedynczy wynik dla drobnej zmiany linku.</p></details><details><summary>A co z produkcją materiałów na premierę?</summary><p>Pisanie i recenzja tekstów już działają. Przygotowanie grafiki, filmu i publikacja w kilku kanałach to wizja. Potrzebne są jeszcze narzędzia do obsługi plików oraz integracje z kanałami publikacji.</p></details></div></div></section>
-<section class="band" id="why"><div class="in"><span class="over">Inspiracje i decyzje</span><h2>Jak powstał ten model pracy?</h2><p class="lead">Pierwszy pomysł był prosty. Zadanie w Linearze uruchamia agenta. Gdy jedno zgłoszenie zaczęło oznaczać kilka prac z osobnymi recenzjami i zależnościami, pojedynczy status przestał wystarczać. Tak w Capy Ranch pojawiły się potrzeby, zadania i własna historia wykonania.</p>
-<div class="sources"><article><h3><a href="https://github.com/openai/symphony/blob/main/SPEC.md">OpenAI Symphony</a></h3><p>Tablica może zlecać pracę agentom. W Capy Ranch źródłem potrzeby może być też sam Backstage, a historia przebiegu zostaje w bazie po zakończeniu sesji.</p></article>
-<article><h3><a href="https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2">Stripe Minions</a></h3><p>Stałe kroki obok swobodnej pracy modelu. DEV wybiera sposób naprawy, a kod pilnuje kolejnego uruchomienia CI i liczby prób.</p></article>
-<article><h3><a href="https://docs.port.io/factory-lines/overview/">Port.io · Factory lines</a></h3><p>Kontrola czasu, prób i wydatków na poziomie etapu. W Capy Ranch jedna pula obejmuje wszystkie powroty do danego kroku.</p></article>
-<article><h3><a href="https://n8n.io/">n8n</a></h3><p>Edytor z klocków i podgląd wykonanego przebiegu. Rozważaliśmy też użycie n8n do uruchamiania workflow. O wyborze własnego silnika przesądziły zdarzenia spoza schematu.</p></article></div>
-<div class="answers"><details><summary>Czemu nie n8n?</summary><p>Ktoś może scalić PR, gdy DEV wciąż pracuje. Nowy commit może unieważnić recenzję. Po każdym zdarzeniu Core ponownie ocenia cały stan zadania. Tak czy inaczej musiałby obsługiwać przydziały, powroty do tej samej sesji i ochronę przed podwójnym startem. Dlatego dziś to Core prowadzi przebieg, a n8n można wywołać przez HTTP.</p></details><details><summary>Czy kiedyś będzie można wybrać edytor lub silnik workflow?</summary><p>To otwarta możliwość. Wymienny edytor musiałby zachować definicje i wersje workflow. Inny silnik musiałby dodatkowo uzgadniać stan z Ranch Core po zdarzeniach z zewnątrz. Na razie nie ma decyzji o wdrożeniu tej opcji.</p></details></div></div></section>
+<div class="maturity"><article><h3 data-en="Exercised in the pilot">Sprawdzone w pilotażu</h3><p data-en="Planning, opening a PR, running CI, independent review, and updating Linear. In a separate run, the budget limit stopped the agent.">Planowanie, PR, CI, niezależna recenzja i aktualizacja Lineara. W osobnej próbie budżet zatrzymał pracę agenta.</p></article><article><h3 data-en="Covered by tests">W testach</h3><p data-en="Tests covered arbitration between DEV and REV and how Capy responds to timeouts. Both were still awaiting real-world use at the time of the pilot.">Testy objęły rozstrzyganie sporu DEV–REV przez arbitra oraz reakcje na przekroczenie limitów czasu. W chwili pilotażu oba mechanizmy czekały na sprawdzenie przy rzeczywistej pracy.</p></article><article><h3 data-en="Follow-up after the pilot">Dalsze próby po pilotażu</h3><p data-en="A larger goal with interdependent tasks and requirements that change while work is under way.">Większy cel z zależnymi zadaniami i zmianą wymagań w trakcie pracy.</p></article></div>
+<div class="answers"><details><summary data-en="What do these figures measure?">Co dokładnie mierzą te liczby?</summary><p data-en="The timer started when the plan was approved and stopped when the PR was ready for human review, including time spent waiting for CI. Model usage cost $0.0255, including planning. This was a single run to make a small link change.">Czas biegnie od zatwierdzenia planu do gotowości PR-a do oceny przez człowieka. Obejmuje CI. Koszt modeli wyniósł 0,0255 USD razem z planowaniem. To pojedynczy wynik dla drobnej zmiany linku.</p></details><details><summary data-en="What about producing launch materials?">A co z produkcją materiałów na premierę?</summary><p data-en="Writing and reviewing text already work. The launch example illustrates a future workflow for creating graphics and video and publishing across channels. It still needs file tools and publishing integrations.">Pisanie i recenzja tekstów już działają. Przygotowanie grafiki, filmu i publikacja w kilku kanałach to wizja. Potrzebne są jeszcze narzędzia do obsługi plików oraz integracje z kanałami publikacji.</p></details></div></div></section>
+<section class="band" id="why"><div class="in"><span class="over" data-en="Inspiration and design decisions">Inspiracje i decyzje</span><h2 data-en="How did this way of working take shape?">Jak powstał ten model pracy?</h2><p class="lead" data-en="The first idea was simple. A Linear issue would start an agent. When one issue began to involve several pieces of work with separate reviews and dependencies, a single status stopped being enough. That led to goals, tasks, and a run history in Capy.">Pierwszy pomysł był prosty. Zgłoszenie w Linearze uruchamia agenta. Gdy jedno zgłoszenie zaczęło oznaczać kilka prac z osobnymi recenzjami i zależnościami, pojedynczy status przestał wystarczać. Tak w Capy pojawiły się cele, zadania i historia wykonania.</p>
+<div class="sources"><article><h3><a href="https://github.com/openai/symphony/blob/main/SPEC.md">OpenAI Symphony</a></h3><p data-en="A board can send work to agents. In Capy, a goal can also start in Backstage. The database retains the run history after the session ends.">Tablica może zlecać pracę agentom. W Capy cel może powstać także w Backstage, a historia przebiegu zostaje w bazie po zakończeniu sesji.</p></article>
+<article><h3><a href="https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2">Stripe Minions</a></h3><p data-en="The workflow has fixed steps with room for the model to make decisions. DEV chooses how to fix the issue, and code handles rerunning CI and enforcing the retry limit.">Stałe kroki obok swobodnej pracy modelu. DEV wybiera sposób naprawy, a kod pilnuje kolejnego uruchomienia CI i liczby prób.</p></article>
+<article><h3><a href="https://docs.port.io/factory-lines/overview/">Port.io · Factory lines</a></h3><p data-en="Time, attempts, and spending are controlled at the step level. In Capy, each step has a shared allowance across all visits.">Kontrola czasu, prób i wydatków na poziomie kroku. W Capy każda wizyta w danym kroku korzysta z tej samej puli.</p></article>
+<article><h3><a href="https://n8n.io/">n8n</a></h3><p data-en="A block-based editor and a view of completed runs. We considered using n8n to run workflows. Events outside the workflow diagram drove the decision to build our own engine.">Edytor z klocków i podgląd wykonanego przebiegu. Rozważaliśmy też użycie n8n do uruchamiania workflow. O wyborze własnego silnika przesądziły zdarzenia spoza schematu.</p></article></div>
+<div class="answers"><details><summary data-en="Why did Capy build its own workflow engine?">Dlaczego Capy ma własny silnik workflow?</summary><p data-en="Someone can merge a PR while DEV is still working. A new commit can invalidate a review. Core reevaluates the task after each event. It also tracks assignments, resumes existing sessions, and prevents duplicate starts. Core runs the workflow and can call n8n over HTTP.">Ktoś może scalić PR, gdy DEV wciąż pracuje. Nowy commit może unieważnić recenzję. Po każdym zdarzeniu Core ponownie ocenia stan zadania. Zarządza też przydziałami, wznawia istniejące sesje i zapobiega podwójnym startom. Core prowadzi przebieg, a n8n może wywołać przez HTTP.</p></details><details><summary data-en="Will users be able to choose a workflow editor or engine?">Czy kiedyś będzie można wybrać edytor lub silnik workflow?</summary><p data-en="The option is open. An alternative editor would need to preserve workflow definitions and versions. Another engine would also need to reconcile its state with Ranch Core after external events. There is no implementation decision yet.">To otwarta możliwość. Wymienny edytor musiałby zachować definicje i wersje workflow. Inny silnik musiałby dodatkowo uzgadniać stan z Ranch Core po zdarzeniach z zewnątrz. Na razie nie ma decyzji o wdrożeniu tej opcji.</p></details></div></div></section>
 <dialog id="zoom"><button id="zoomx" class="alt">Close</button><div id="zoomin"><img alt=""></div></dialog>
-<footer><div class="in"><a class="brand" href="https://letsdev.it/blog/"><img src="img/letsdev.png" alt="letsdev.it" width="720" height="68"></a><span>© 2026 letsdev.it · Marcin Liszewski</span><a class="repo" href="https://github.com/letsdev-it/capy/issues">Zgłoś problem</a><a href="https://github.com/letsdev-it/capy/blob/main/LICENSE">MIT</a><a href="#start">Na górę</a></div></footer>
+<footer><div class="in"><a class="brand" href="https://letsdev.it/blog/"><img src="img/letsdev.png" alt="letsdev.it" width="720" height="68"></a><span>© 2026 letsdev.it · Marcin Liszewski</span><a class="repo" href="https://github.com/letsdev-it/capy/issues" data-en="Report an issue">Zgłoś problem</a><a href="https://github.com/letsdev-it/capy/blob/main/LICENSE">MIT</a><a href="#start" data-en="Back to top">Na górę</a></div></footer>
+
 <script>
 {
-let lang='en';const PL={"An organisation for autonomous agents":"Organizacja pracy dla autonomicznych agentów",
-"Must it happen? Code makes sure.":"Musi się wydarzyć? Pilnuje tego kod.",
-"Even if the agent thinks the step is pointless.":"Nawet jeśli agent uzna krok za zbędny.",
-"An approval belongs to one exact commit":"Zgoda dotyczy konkretnego commita",
-"Needs judgement? The Capy decides.":"Wymaga oceny? Decyduje Capy.",
-"Whether the reviewer has a point":"Czy uwaga recenzenta jest słuszna",
-"Human":"Człowiek",
-"Under the hood":"Pod maską",
-"<b>Ranch Core:<\/b> the rules, the workflow engine and state in a database, with no dependency on Backstage":"<b>Ranch Core:<\/b> reguły, silnik workflow i stan w bazie, bez zależności od Backstage",
-"the runner opens the connection<i><\/i>WebSocket: state, orders, results":"runner sam otwiera połączenie<i><\/i>WebSocket: stan, zlecenia, wyniki",
-"A host with herds":"Host ze stadami",
-"Any machine, even a laptop behind NAT.":"Dowolna maszyna, także laptop za NAT.",
-"<b>Runner:<\/b> starts Capies and enforces the time limits":"<b>Runner:<\/b> uruchamia Capies i pilnuje limitów",
-"Inspiration":"Inspiracja",
-"What it is":"Czym jest",
-"What inspired us":"Co nas zainspirowało",
-"What we do differently":"Co robimy inaczej",
-"Where we are":"Gdzie jesteśmy",
-"What we don’t know yet":"Czego jeszcze nie wiemy",
-"Capy Ranch, part of Software Fabric":"Capy Ranch, część projektu Software Fabric",
-"DEV is writing":"DEV pisze",
-"Order":"Zlecenie",
-"Done":"Gotowe",
-"green":"zielone",
-"red":"czerwone",
-"approved":"zgoda",
-"changes":"uwagi",
-"3rd rejection":"3. odrzucenie",
-"3rd time":"3. raz",
-"REV is right":"racja REV",
-"DEV is right":"racja DEV",
-"The Capy clones the repository, edits a file and opens a PR. The broken link is in it.":"Capy klonuje repozytorium, zmienia plik i otwiera PR. Zły link jest w środku.",
-"CI is red":"CI jest czerwone",
-"The site tests catch the mistake. Nobody has to spot it in the PR, and REV knows nothing about it yet.":"Testy strony znajdują błąd. Nikt nie musi go wypatrzeć w PR, a REV jeszcze o niczym nie wie.",
-"The same DEV fixes it":"Ta sama DEV poprawia",
-"It gets the failure with a link and remembers what it did. A new commit appears.":"Dostaje błąd z linkiem i pamięta, co robiła. Powstaje nowy commit.",
-"CI is green":"CI jest zielone",
-"What counts is the result for the new commit, not the old one.":"Liczy się wynik dla nowego commita, nie dla poprzedniego.",
-"REV reviews and approves":"REV ocenia i akceptuje",
-"It only sees the fixed version. Its approval is tied to that commit.":"Widzi tylko poprawioną wersję. Jej zgoda jest przypięta do tego commita.",
-"The PR waits for a human":"PR czeka na człowieka",
-"CI is checking the commit":"CI sprawdza commit",
-"The system does the waiting, so DEV uses no model time.":"Czeka system, więc DEV nie zużywa w tym czasie modelu.",
-"Pause":"Pauza",
-"Play again":"Odtwórz od początku",
-"Play":"Odtwórz",
-"An open specification: a task board starts the agents.":"Otwarta specyfikacja: tablica zadań uruchamia agentów.",
-"Keeping tasks apart from sessions, and spotting silence.":"Oddzielenie zadań od sesji i wykrywanie ciszy.",
-"There the scheduler’s state lives in memory. We keep runs, steps and decisions in a database.":"Tam stan planisty żyje w pamięci. My trzymamy przebiegi, kroki i decyzje w bazie.",
-"Stripe’s internal system. The company reports over 1,300 merged PRs a week.":"Wewnętrzny system Stripe. Firma podaje ponad 1300 scalonych PR tygodniowo.",
-"CI in a loop with limited tries, and fixed steps next to the agent.":"CI w pętli z limitem prób i stałe kroki obok agenta.",
-"Ours is far smaller: ordinary machines, even a laptop, and workflows you put together yourself.":"U nas skala jest dużo mniejsza: zwykłe maszyny, nawet laptop, i workflow, które składasz sam.",
-"Production lines for agents in a developer portal.":"Linie pracy dla agentów w portalu dla deweloperów.",
-"Limits on time, tries and spending per stage.":"Limity czasu, prób i wydatków na etap.",
-"We build on Backstage as the portal and run the engine ourselves.":"Portalem jest u nas Backstage, a silnik prowadzimy sami.",
-"Need":"Potrzeba",
-"What you want to achieve, in your own words. You add it in Backstage.":"To, co chcesz osiągnąć, własnymi słowami. Dodajesz ją w Backstage.",
-"Tasks":"Zadania",
-"Do the steps that need an agent. The rest is done by the system, or by you.":"Wykonują kroki, które wymagają agenta. Resztę robi system albo Ty.",
-"How does the shop handle failed payments today?":"Jak sklep obsługuje dziś nieudane płatności?",
-"Guest checkout form":"Formularz zakupu dla gościa",
-"waits for the answer":"czeka na odpowiedź",
-"Tell customers about it":"Powiadomienie klientów",
-"waits for the form":"czeka na formularz",
-"From a need to a result":"Od potrzeby do wyniku",
-"Guests can check out without an account":"Gość może kupić bez zakładania konta",
-"Task":"Zadanie",
-"a Mac on a desk":"Mac na biurku",
-"small, fast model":"mały, szybki model",
-"large model":"duży model",
-"a Linux server":"serwer z Linuksem",
-"at home, behind NAT":"w domu, za NAT",
-"local model":"model lokalny",
-"One ranch, many machines":"Jedno ranczo, wiele maszyn",
-"n8n has workflows too. What is different?":"n8n też ma workflow. Czym to się różni?",
-"Fuses for time, money and loops":"Bezpieczniki na czas, koszty i pętle",
-"Time":"Czas",
-"15 minutes":"15 minut",
-"2 hours":"2 godziny",
-"of work in one attempt. Waiting for you or for a model limit doesn’t count.":"pracy w jednej próbie. Czekanie na Ciebie albo na limit modelu się nie liczy.",
-"Money":"Koszty",
-"Loops":"Pętle",
-"2 fixes":"2 poprawki",
-"10 passes":"10 przejść",
-"Roles, and the herds that fill them":"Role i stada, które je obsadzają",
-"Reviewer":"Recenzent",
-"Your own role":"Twoja własna rola",
-"<b>Personality<\/b> system prompt":"<b>Osobowość<\/b> prompt systemowy",
-"<b>Knowledge<\/b> skills and documents":"<b>Wiedza<\/b> skills i dokumenty",
-"<b>Abilities<\/b> MCP and tools":"<b>Możliwości<\/b> MCP i narzędzia",
-"<b>Engine<\/b> harness and model":"<b>Napęd<\/b> harness i model",
-"<b>Places<\/b> how many Capies at once":"<b>Miejsca<\/b> ile Capies naraz",
-"How a Capy comes to life":"Jak Capy przychodzi na świat",
-"Why Backstage":"Dlaczego Backstage",
-"Knowledge is already there":"Wiedza już tam jest",
-"One place, one set of permissions":"Jedno miejsce, jedne uprawnienia",
-"An empty catalog is fine":"Pusty katalog wystarczy",
-"From a need to the right repositories":"Od potrzeby do właściwych repozytoriów",
-"A step needs a DEV":"Krok potrzebuje DEV",
-"Herds with this role":"Stada z tą rolą",
-"Host with a free place":"Host z wolnym miejscem",
-"New Capy":"Nowa Capy",
-"“Guests can pay without an account”":"„Gość płaci bez konta”",
-"Checkout service":"Usługa koszyka",
-"Two tasks":"Dwa zadania",
-"Close":"Zamknij",
-"How a question reaches you":"Jak pytanie trafia do Ciebie",
-"Capy asks":"Capy pyta",
-"You answer":"Odpowiadasz",
-"Same session":"Ta sama sesja",
-"This is what it looks like":"Tak to wygląda",
-"Every task, what it waits for and on whom. You can see which Capy is at work and which one ran out of model quota.":"Wszystkie zadania razem z tym, na co i na kogo czekają. Widać, która Capy pracuje, a której skończył się limit modelu.",
-"Board":"Tablica",
-"A finished task on its workflow. The numbers show how often the run passed each block, and Replay plays it back.":"Skończone zadanie na swoim workflow. Liczby pokazują, ile razy przebieg przeszedł przez dany klocek, a Replay go odtwarza.",
-"Run of a task":"Przebieg zadania",
-"A loop without code: a writer, a critic and a condition that stops it after three rounds.":"Pętla bez kodu: autor, krytyk i warunek, który zatrzymuje ją po trzech rundach.",
-"Everything that needs a person: questions, pull requests, problems and results.":"Wszystko, co wymaga człowieka: pytania, pull requesty, problemy i wyniki.",
-"The machines, their herds and every Capy, with a switch that stops new work from coming in.":"Maszyny, ich stada i każda Capy, z przełącznikiem, który wstrzymuje nowe zlecenia.",
-"Herds":"Stada",
-"Free-range agents. Solid fences.":"Agenci z wolnego wybiegu. Solidne ogrodzenie.",
-"Code is only the first product":"Kod to tylko pierwszy produkt",
-"Document":"Dokument",
-"Email":"Mail",
-"Graphic":"Grafika",
-"Video":"Wideo",
-"Code":"Kod",
-"For example, a launch kit. The order: “Tell the world about the new feature.”":"Na przykład zestaw na premierę. Zlecenie: „Opowiedz światu o nowej funkcji”.",
-"Artist":"Grafik",
-"Producer":"Producent",
-"Not this one":"Do poprawy",
-"The writer drafts the words":"Autor pisze teksty",
-"A document and an email from one order, in one session.":"Dokument i mail z jednego zlecenia, w jednej sesji.",
-"The artist makes the graphic":"Grafik robi grafikę",
-"It gets the text as a variable, so nobody copies anything by hand.":"Dostaje tekst jako zmienną, więc nikt niczego nie przekleja ręcznie.",
-"The producer makes the video":"Producent robi wideo",
-"Picture and sound in one file. It could be a completely different agent behind another adapter.":"Obraz i dźwięk w jednym pliku. Może to być zupełnie inny agent, za innym adapterem.",
-"The critic sends one thing back":"Krytyk odsyła jedną rzecz",
-"The graphic doesn’t match the tone of the text. Everything else is fine.":"Grafika nie pasuje do tonu tekstu. Cała reszta jest w porządku.",
-"The same artist paints it again":"Ten sam grafik poprawia",
-"It remembers the order and gets the reason, so it changes only what is needed.":"Pamięta zlecenie i dostaje uzasadnienie, więc zmienia tylko to, co trzeba.",
-"The critic accepts the kit":"Krytyk akceptuje zestaw",
-"Now everything fits together.":"Teraz wszystko do siebie pasuje.",
-"A human has the last word":"Ostatnie słowo ma człowiek",
-"One approval for the whole kit, in the same Inbox as pull requests.":"Jedna zgoda na cały zestaw, w tym samym Inboxie co pull requesty.",
-"Everything goes its own way":"Wszystko leci w swoją stronę",
-"The video to YouTube, the graphic to Instagram, the text and the email out as a newsletter.":"Wideo na YouTube, grafika na Instagram, a tekst i mail jako newsletter.",
-"Publish":"Publikacja",
-"The whole team retires":"Cały zespół idzie na emeryturę",
-"The work is delivered, so the places in the herds are free again.":"Praca jest oddana, więc miejsca w stadach są znów wolne.",
-"The request is in the Inbox and on the board. The decision is yours.":"Prośba jest w Inboxie i na tablicy. Decyzja należy do Ciebie.",
-"The merge launches your own pipeline. For the ranch, the task ends right here.":"Merge uruchamia Twój własny pipeline. Dla rancza zadanie kończy się właśnie tutaj.",
-"A REV is made for this task":"Do tego zadania powstaje REV",
-"It gets a session of its own, so it looks at the change with fresh eyes.":"Dostaje własną sesję, więc patrzy na zmianę świeżym okiem.",
-"A DEV is made for this task":"Do tego zadania powstaje DEV",
-"The PR goes back to the human":"PR wraca do człowieka",
-"REV approved the new commit, so only the human is left.":"REV zaakceptowała nowy commit, więc został już tylko człowiek.",
-"Ranch":"Ranczo",
-"Diagram":"Schemat",
-"Everything around the core plugs in":"Wszystko wokół rdzenia jest wtyczką",
-"rules, workflows, state":"zasady, workflow, stan",
-"Agents":"Agenci",
-"Your own":"Własny",
-"Git providers":"Dostawcy Git",
-"Pull requests, reviews, checks and short-lived tokens.":"Pull requesty, recenzje, checki i krótko żyjące tokeny.",
-"Boards":"Tablice",
-"Workflow blocks":"Klocki workflow",
-"Built-in blocks":"Klocki wbudowane",
-"Deploy":"Wdrożenie",
-"Notifications":"Powiadomienia",
-"A human asks for a change":"Człowiek prosi o zmianę",
-"The link works, but the sentence is too long. One comment in the PR is enough, with no command for the agent.":"Link działa, ale zdanie jest za długie. Wystarczy jedna uwaga w PR, bez osobnego polecenia dla agenta.",
-"The same DEV takes the comment":"Uwagę bierze ta sama DEV",
-"It still remembers the task, so nobody has to explain it from the start.":"Nadal pamięta zadanie, więc nikt nie musi go tłumaczyć od początku.",
-"CI is green again":"CI znów jest zielone",
-"A new commit, so the checks start from scratch.":"To nowy commit, więc sprawdzanie zaczyna się od zera.",
-"REV judges the new version":"REV ocenia nową wersję",
-"The earlier approval was for an older commit, so it no longer counts.":"Wcześniejsza zgoda dotyczyła starszego commita, więc już się nie liczy.",
-"The human approves and merges":"Człowiek akceptuje i scala",
-"Second time lucky. The system notices the merge by itself.":"Za drugim razem się udało. System sam zauważa merge.",
-"Both Capies retire":"Obie kapibary idą na emeryturę",
-"The task is done, their places in the herds are free, and their history stays.":"Zadanie jest skończone, miejsca w stadach są wolne, a historia zostaje.",
-"Comment":"Uwaga",
-"comment":"uwaga",
-"Retired":"Emerytura",
-"One change, please":"Jedna poprawka",
-"Approved":"Akceptuję",
-"That was one workflow. You build the others.":"To był jeden workflow. Kolejne składasz sam.",
-"Question":"Pytanie",
-"Answer":"Odpowiedź",
-"Writer":"Autor",
-"Critic":"Krytyk",
-"Text":"Tekst",
-"Condition":"Warunek",
-"works":"działa",
-"planned":"w planie",
-"idea":"pomysł",
-"One agent can write code. When several work at once, someone has to keep an eye on reviews, tests, costs and order. The idea of Capy Ranch: you design the workflow, the agents work their own way, and code keeps the rules, not a prompt.":"Jeden agent potrafi napisać kod. Gdy pracuje ich kilku, ktoś musi dopilnować recenzji, testów, kosztów i kolejności. Pomysł na Capy Ranch: Ty układasz workflow, agenci pracują po swojemu, a zasad pilnuje kod, nie prompt.",
-"Why it exists":"Dlaczego powstało",
-"Claude Code and Codex handle a single task well. Trouble starts when there are more tasks and more agents, and you don’t want to watch every session.":"Claude Code i Codex dobrze radzą sobie z pojedynczym zadaniem. Kłopoty zaczynają się, gdy zadań i agentów jest więcej, a Ty nie chcesz pilnować każdej sesji.",
-"<b>Who checked it?<\/b> An author shouldn’t grade its own work.":"<b>Kto to sprawdził?<\/b> Autor nie powinien oceniać sam siebie.",
-"<b>Which version?<\/b> A new commit came in after the approval. Does the approval still stand?":"<b>Którą wersję?<\/b> Po akceptacji doszedł nowy commit. Czy zgoda nadal obowiązuje?",
-"<b>What if someone gets stuck?<\/b> An agent can hang, go round in circles or spend the whole budget overnight.":"<b>Co, gdy ktoś utknie?<\/b> Agent może się zawiesić, kręcić w kółko albo przez noc wydać cały budżet.",
-"<b>Who decided that?<\/b> The answer shouldn’t get lost in a chat history.":"<b>Kto o tym zdecydował?<\/b> Odpowiedź nie powinna ginąć w historii czatu.",
-"You can put all of this in a prompt and hope the agent remembers. We want the most important rules to live outside the agent and survive a change of model, prompt or tool.":"Można to wszystko wpisać do promptu i liczyć, że agent będzie pamiętał. Wolimy, żeby najważniejsze zasady działały poza agentem i przetrwały zmianę modelu, promptu albo narzędzia.",
-"That is the vision: agents with roles, a shared board and limits, and a human who makes the decisions that matter. Code comes first, any other work after it.":"Taka jest wizja: agenci z rolami, wspólną tablicą i limitami oraz człowiek, który podejmuje ważne decyzje. Zaczynamy od kodu, a potem każda inna praca.",
-"<b>When you don’t need it:<\/b> for one quick task, just open Claude Code. A ranch starts to pay off when there is a team of agents, or when the process matters.":"<b>Kiedy tego nie potrzebujesz:<\/b> do jednego szybkiego zadania po prostu otwórz Claude Code. Ranczo zaczyna się opłacać, gdy agentów jest zespół albo gdy liczy się proces.",
-"This page shows the whole idea, and the idea is ahead of the code. The marks say how far each part is:":"Ta strona pokazuje cały pomysł, a pomysł wyprzedza kod. Oznaczenia mówią, jak daleko jest każda część:",
-"built, and checked in tests or on small tasks":"zbudowane, sprawdzone w testach albo na małych zadaniach",
-"the direction is set, the work is still ahead":"kierunek jest ustalony, praca dopiero przed nami",
-"where this could lead":"dokąd to może prowadzić",
-"Code keeps the rules. The agent decides how to work.":"Kod pilnuje zasad. Agent decyduje, jak pracować.",
-"We call a single agent a <b>Capy<\/b>. It is created for one role in one task. A <b>workflow<\/b> sets out the steps, and the engine, <b>Ranch Core<\/b>, leads the task through them.":"Pojedynczego agenta nazywamy <b>Capy<\/b>. Powstaje do jednej roli w jednym zadaniu. <b>Workflow<\/b> określa kroki, a silnik, <b>Ranch Core<\/b>, prowadzi przez nie zadanie.",
-"Even if the agent thinks the step is pointless. In the built-in development workflow it looks like this: <i class=\"st st-on\">works<\/i>":"Nawet jeśli agent uzna krok za zbędny. We wbudowanym workflow deweloperskim wygląda to tak: <i class=\"st st-on\">działa<\/i>",
-"The change is reviewed by a different Capy than its author":"Zmianę ocenia inna Capy niż autor",
-"Red CI goes back to the author before a reviewer sees it":"Czerwone CI wraca do autora, zanim zobaczy je recenzent",
-"The loop of fixes has a limit":"Pętla poprawek ma limit",
-"Inside its step a Capy is on its own. The workflow only expects a result.":"Wewnątrz kroku Capy jest w pełni samodzielna. Workflow oczekuje tylko wyniku.",
-"Where to start and how to solve the problem":"Od czego zacząć i jak rozwiązać problem",
-"Whether to call in subagents":"Czy powołać subagentów",
-"Which knowledge, MCP servers, skills and tools to use from its harness, the program it runs in (for example OpenCode)":"Z jakiej wiedzy, serwerów MCP, skills i narzędzi skorzystać w swoim harnessie, czyli programie, w którym działa (np. OpenCode)",
-"When to ask a human a question or for permission":"Kiedy zapytać człowieka albo poprosić go o zgodę",
-"<b>Linear and the other plugins are optional.<\/b> They bring needs in from the board you already use and send progress back. Without them everything works from Backstage, and GitHub is needed only when a task concerns a repository. <i class=\"st st-on\">works<\/i>":"<b>Linear i pozostałe pluginy są opcjonalne.<\/b> Przynoszą potrzeby z tablicy, której już używasz, i odsyłają tam postęp. Bez nich wszystko działa z samego Backstage, a GitHub jest potrzebny tylko wtedy, gdy zadanie dotyczy repozytorium. <i class=\"st st-on\">działa<\/i>",
-"One small need has already gone all the way to a merge. Next comes a larger one, with tasks that wait for each other. <i class=\"st st-plan\">planned<\/i>":"Jedna mała potrzeba przeszła już całą drogę do merge’a. Następna będzie większa, z zadaniami, które na siebie czekają. <i class=\"st st-plan\">w planie<\/i>",
-"You write them yourself, or the Ranch Planner proposes them. A task can wait for another one.":"Piszesz je sam albo proponuje je Ranch Planner. Zadanie może czekać na inne.",
-"The steps of one task. Every task has its own workflow, so one need can bring code, a text and an analysis.":"Kroki jednego zadania. Każde ma własny workflow, więc jedna potrzeba może dać kod, tekst i analizę.",
-"One task, from request to merge":"Jedno zadanie, od zlecenia do merge’a",
-"A simulation of the development workflow. DEV, the developer, leaves a broken link in the change. CI, REV (the reviewer) and a human take it from there.":"Symulacja workflow deweloperskiego. DEV, czyli developer, zostawia w zmianie zły link. Resztą zajmują się CI, REV (recenzent) i człowiek.",
-"The pace is made up and the diagram is simplified.":"Tempo jest umowne, a schemat uproszczony.",
-"Real screens of the panel in Backstage, filled with the work of a made-up bookshop.":"Prawdziwe ekrany panelu w Backstage, wypełnione pracą zmyślonej księgarni.",
-"You put a workflow together from blocks in an editor, with branches, loops, variables and versions. A Planning workflow turns a need into tasks, a Delivery workflow does one task.":"Workflow składasz z klocków w edytorze: z odnogami, pętlami, zmiennymi i wersjami. Workflow typu Planning zamienia potrzebę w zadania, a Delivery wykonuje jedno zadanie.",
-"The engine doesn’t care what comes out at the end. The same blocks, reviews and human approval could lead to a campaign, a report or a film.":"Silnikowi jest wszystko jedno, co powstaje na końcu. Te same klocki, recenzje i zgoda człowieka mogłyby prowadzić do kampanii, raportu albo filmu.",
-"A simulation of an idea. Files and media need agents that can make them, and blocks such as YouTube, Instagram or email, which plugins could add. Texts already get written and reviewed this way. <i class=\"st st-on\">works<\/i>":"To symulacja pomysłu. Pliki i multimedia wymagają agentów, którzy umieją je tworzyć, oraz klocków takich jak YouTube, Instagram czy mail, które mogłyby dodać pluginy. Teksty już dziś powstają i przechodzą recenzję w ten sposób. <i class=\"st st-on\">działa<\/i>",
-"Same role, a different developer":"Ta sama rola, inny developer",
-"The role says that a herd is set up as a developer. Tags say what kind: its level, speciality (frontend, backend) or cost.":"Rola mówi, że stado ma konfigurację programisty. Tagi mówią, jakiego: poziom, specjalizacja (frontend, backend) albo koszt.",
-"The workflow lists the options, such as levels, and the Ranch Planner can pick one of them to match how hard the task is. One workflow is enough, and you pay for a strong model only where it is needed.":"Workflow podaje opcje, np. poziomy, a Ranch Planner może wybrać jedną z nich, zależnie od trudności zadania. Wystarcza jeden workflow, a za mocny model płacisz tylko tam, gdzie jest potrzebny.",
-"If a junior can’t cope, the workflow can change the level, for example when the arbiter hands the task to a senior.":"Gdy junior sobie nie radzi, workflow może zmienić poziom, np. arbiter skieruje zadanie do seniora.",
-"Payments without an account":"Płatności bez zakładania konta",
-"“Hard, only a senior”":"„Trudne, tylko senior”",
-"<b>Required:<\/b> the task waits for such a herd":"<b>Wymagany:<\/b> zadanie czeka na takie stado",
-"A typo in the footer":"Literówka w stopce",
-"“One line, preferably a junior”":"„Jedna linijka, najlepiej junior”",
-"<b>Preferred:<\/b> if there is none, a mid will do":"<b>Preferowany:<\/b> gdy go nie ma, wystarczy mid",
-"A herd can already have such tags (its capabilities), but for now work is assigned by role alone.":"Stado może już mieć takie tagi (to jego capabilities), ale na razie praca jest przydzielana tylko według roli.",
-"A workflow never asks for a particular agent, only for a role. A role is what makes a Capy good at something: its personality, its knowledge and what it can do.":"Workflow nie prosi o konkretnego agenta, tylko o rolę. Rola to wszystko, dzięki czemu Capy jest w czymś dobra: osobowość, wiedza i możliwości.",
-"Developer":"Developer",
-"Writes the code and fixes it. It may disagree with a comment if it explains why.":"Pisze kod i go poprawia. Może się nie zgodzić z uwagą, jeśli to uzasadni.",
-"Judges the change in its own session, possibly with another model.":"Ocenia zmianę we własnej sesji, także na innym modelu.",
-"Arbiter":"Arbiter",
-"Settles disputes between the developer and the reviewer. So far only in tests.":"Rozstrzyga spór developera z recenzentem. Na razie tylko w testach.",
-"Security, documentation, design, marketing: whatever your work needs.":"Bezpieczeństwo, dokumentacja, design, marketing: co tylko jest potrzebne.",
-"Capy Herd: a role with a setup":"Capy Herd, czyli rola z konfiguracją",
-"A specialised herd on one host. Every Capy comes from such a herd.":"Wyspecjalizowane stado na jednym hoście. Każda Capy pochodzi z takiego stada.",
-"For now the last three come from the harness on the host.":"Na razie te trzy ostatnie pochodzą z harnessu na hoście.",
-"Any host with the right herd and a free place can take the work. To grow, you add a machine.":"Workflow określa rolę. Ranch Foreman przydziela pracę stadu z wolnym miejscem, a runner przygotowuje sesję dla nowej Capy.",
-"Ranch Planner":"Ranch Planner",
-"Splits needs into tasks and knows what is already on the board. For now it comes from the arbiter’s herd.":"Proponuje podział potrzeby na zadania, ich zależności i workflow. Obecnie do planowania służy Capy ze stada arbitra.",
-"Sets the goal, approves the plan, merges, answers. Whatever waits for a human lands in an Inbox that can’t be muted.":"Wyznacza cel, zatwierdza plan, scala, odpowiada. Co na niego czeka, trafia do Inboxa, którego nie da się wyciszyć.",
-"Freedom needs limits that work outside the agent’s session. You set them per block.":"Swoboda potrzebuje granic, które działają poza sesją agenta. Ustawiasz je osobno w każdym klocku.",
-"of silence end the attempt. The same Capy tries once more, then we ask a human.":"ciszy i koniec próby. Ta sama Capy próbuje jeszcze raz, a potem pytamy człowieka.",
-"Your budget":"Twój budżet",
-"in dollars or tokens. There is no limit until you set one.":"w dolarach albo tokenach. Dopóki go nie ustawisz, limitu nie ma.",
-"One pool":"Jedna pula",
-"for all rounds of a block, so a loop doesn’t get a new one each time.":"na wszystkie rundy klocka, więc pętla nie dostaje co raz nowej.",
-"of red CI and 3 rejections in the development workflow. Then a human or the arbiter steps in.":"czerwonego CI i 3 odrzucenia w workflow deweloperskim. Potem wchodzi człowiek albo arbiter.",
-"through any block, in case somebody drew a loop by mistake.":"przez dowolny klocek, na wypadek pętli narysowanej przez pomyłkę.",
-"Sometimes a second try or the arbiter is enough. When it isn’t, the task waits in your Inbox with the reason, and you decide what next.":"Czasem wystarczy druga próba albo arbiter. Gdy to za mało, zadanie czeka w Inboxie razem z powodem, a Ty decydujesz, co dalej.",
-"The budget has already stopped a real Capy, the time limits so far only test ones.":"Budżet zatrzymał już prawdziwą Capy, limity czasu na razie tylko testowe.",
-"Enlarge":"Powiększ",
-"Ranch Core hands out the work":"Ranch Foreman rozdziela pracę",
-"Hosts offer their free places, and herds decide what kind of Capy is born there.":"Ranch Foreman przydziela pracę stadom. Na każdym hoście runner uruchamia Capy zgodnie z konfiguracją stada.",
-"Each coloured label is a herd, each capybara a Capy with a task, and each empty frame a free place. Assigning work by the junior and senior tags is planned.":"Każda kolorowa etykieta to stado, każda kapibara to Capy z zadaniem, a pusta ramka to wolne miejsce. Przydział według tagów junior i senior jest w planie.",
-"Decisions live in one place, work happens on separate machines. After every event the engine looks at the whole state of the task again.":"Decyzje są w jednym miejscu, praca na osobnych maszynach. Po każdym zdarzeniu silnik ocenia cały stan zadania od nowa.",
-"Backstage":"Backstage",
-"The panel, the API and the engine in one process.":"Panel, API i silnik w jednym procesie.",
-"<b>Panel:<\/b> board, workflow editor, Replay, Inbox":"<b>Panel:<\/b> tablica, edytor workflow, Replay, Inbox",
-"<b>Harness:<\/b> runs the agent’s session and gives it tools":"<b>Harness:<\/b> prowadzi sesję agenta i daje mu narzędzia",
-"Isolation depends on the harness":"Izolacja zależy od harnessu",
-"What a Capy can reach follows from the harness you choose, what it offers, how it is set up and how we connect it.":"To, do czego Capy ma dostęp, wynika z wybranego harnessu, jego możliwości i konfiguracji oraz z tego, jak go podłączymy.",
-"<i class=\"st st-on\">works<\/i> OpenCode, with a separate workspace and separate environment variables for each Capy. It is a starting point, not the final design: Capies on one host still share a system account, so the host should hold only what they may see.":"<i class=\"st st-on\">działa<\/i> OpenCode, a w nim niezależny workspace i osobne zmienne środowiskowe dla każdej Capy. To punkt wyjścia, a nie docelowy wybór: Capies na jednym hoście pracują dziś na wspólnym koncie systemowym, więc host powinien mieć tylko to, co mogą widzieć.",
-"<i class=\"st st-plan\">planned<\/i> Work on the harness itself: skills, MCP and the sandbox.":"<i class=\"st st-plan\">w planie<\/i> Prace nad samym harnessem: skills, MCP i sandbox.",
-"A Capy can ask at any moment. You don’t have to watch its session: the answer goes back to the same one.":"Capy może zapytać w każdej chwili. Nie musisz pilnować jej sesji: odpowiedź wraca do tej samej.",
-"Backstage is an open source developer portal. Companies keep a catalog of their services in it, with owners, repositories and documentation.":"Backstage to otwartoźródłowy portal dla deweloperów. Firmy trzymają w nim katalog usług z właścicielami, repozytoriami i dokumentacją.",
-"The catalog and TechDocs say what an agent should know before it touches anything: what a service does, how it works and where its code lives.":"W katalogu i TechDocs jest to, co agent powinien wiedzieć, zanim czegokolwiek dotknie: co robi usługa, jak działa i gdzie jest jej kod.",
-"Sign-in and access stay where they are, with no other tool to install and secure. Finer roles in the panel will come later. <i class=\"st st-plan\">planned<\/i>":"Logowanie i dostęp zostają tam, gdzie są, bez kolejnego narzędzia do instalowania i zabezpieczania. Dokładniejsze role w panelu dojdą później. <i class=\"st st-plan\">w planie<\/i>",
-"You can start with a bare Backstage and fill in the catalog later, or never.":"Możesz zacząć od gołego Backstage i uzupełnić katalog później albo wcale.",
-"The catalog tells the Ranch Planner which services a need concerns. Until then you name the repository.":"Katalog podpowiada Ranch Plannerowi, których usług dotyczy potrzeba. Do tego czasu repozytorium wskazujesz Ty.",
-"The engine doesn’t know which agent writes the code, where the repository lives or who sends the notifications. You should be able to swap any of them without changing the rules.":"Silnik nie wie, jaki agent pisze kod, gdzie leży repozytorium ani kto wysyła powiadomienia. Każdą z tych rzeczy ma się dać wymienić bez zmiany zasad.",
-"Why not something else":"Dlaczego nie inaczej",
-"We took the idea of a block editor and a view of each run from <a href=\"https://docs.n8n.io/build/flow-logic/understand-execution-order\">n8n<\/a>. A run there goes from node to node. Here a PR may be merged while DEV is still working, so the whole state of the task decides what comes next.":"Pomysł na edytor z klocków i podgląd przebiegu wzięliśmy z <a href=\"https://docs.n8n.io/build/flow-logic/understand-execution-order\">n8n<\/a>. Przebieg idzie tam od węzła do węzła. U nas PR może zostać scalony w trakcie pracy DEV, więc o następnym kroku decyduje cały stan zadania.",
-"For plain integrations n8n is the better tool, and the two can work together: a workflow can call n8n over HTTP and wait for its signal.":"Do zwykłych integracji n8n nadaje się lepiej i oba narzędzia mogą współpracować: workflow może wywołać n8n przez HTTP i poczekać na jego sygnał.",
-"Can’t Claude Code or Codex do it alone?":"Czy Claude Code albo Codex nie zrobi tego sam?",
-"Often it can, and a Capy is exactly such an agent. We don’t want to replace a harness, only to give it a team: a shared queue, limits, a reviewer with fresh eyes and a history of decisions.":"Często tak, a Capy to właśnie taki agent. Nie chcemy zastępować harnessu, tylko dać mu zespół: wspólną kolejkę, limity, recenzenta, który patrzy świeżym okiem, i historię decyzji.",
-"The question is not what an agent can do, but what you can rely on when nobody is watching.":"Pytanie nie brzmi, co agent potrafi, tylko na czym możesz polegać, gdy nikt nie patrzy.",
-"What we learned from others":"Czego nauczyliśmy się od innych",
-"Where we are and where we are going":"Gdzie jesteśmy i dokąd idziemy",
-"As of 25 December 2026, a week after the first commit, one small issue from Linear has gone all the way to a merge.":"Stan na 25 grudnia 2026, tydzień po pierwszym commicie: jedno małe zgłoszenie z Lineara przeszło całą drogę do merge’a.",
-"under 8 min":"niecałe 8 min",
-"from an approved plan to a PR ready for a human":"od zatwierdzenia planu do PR gotowego dla człowieka",
-"3 min":"3 min",
-"of that was waiting for CI":"z tego zajęło CI",
-"about 2.5¢":"ok. 2,5 centa",
-"for everything, planning included":"za całość, razem z podziałem na zadania",
-"It is one small task, not statistics, but it shows that the parts fit together. What comes next:":"To jedno małe zadanie, a nie statystyka, ale widać, że części do siebie pasują. Co dalej:",
-"Larger needs":"Większe potrzeby",
-"Several tasks that depend on each other, with a human’s comments and changes of mind along the way.":"Kilka zależnych od siebie zadań, z uwagami człowieka i zmianami zdania po drodze.",
-"A stronger harness":"Mocniejszy harness",
-"Specialised herds, with skills, MCP and a sandbox matched to their role.":"Wyspecjalizowane stada: ze skills, MCP i sandboxem dobranymi do roli.",
-"A team of people":"Zespół ludzi",
-"Roles for people, and messages in the messengers they already use.":"Role dla ludzi i wiadomości w komunikatorach, których już używają.",
-"Any kind of work":"Każda praca",
-"Different agents make different products on one ranch, and people set the goals and the fences.":"Różni agenci tworzą różne produkty na jednym ranczu, a ludzie wyznaczają cele i stawiają ogrodzenie.",
-"How the ranch copes with large, tangled needs. How good an arbiter is in a real dispute. Whether these limits suit long tasks. Only real work will tell.":"Jak ranczo poradzi sobie z dużymi, splątanymi potrzebami. Czy arbiter sprawdzi się w prawdziwym sporze. Czy limity pasują do długich zadań. Pokaże to dopiero prawdziwa praca.",
-"One role, one task. It gets a workspace with the repository and a fresh session.":"Jedna rola, jedno zadanie. Dostaje własny workspace z repozytorium i nową sesję.",
-"The Ranch Planner reads the need, the board and the repository, then proposes tasks and a workflow for each. You approve, edit or send it back.":"Ranch Planner czyta potrzebę, tablicę i repozytorium, a potem proponuje zadania i ich workflow. Ty zatwierdzasz, poprawiasz albo odsyłasz.",
-"A Capy reads the repository and answers with the names of the files. Its GitHub token can only read.":"Capy czyta repozytorium i odpowiada, podając nazwy plików. Jej token GitHuba pozwala tylko na odczyt.",
-"One Capy writes, another says what has to change, for three rounds at most.":"Jedna Capy pisze, druga mówi, co zmienić, najwyżej przez trzy rundy.",
-"An adapter starts the agent and passes on its events, answers and cost.":"Adapter uruchamia agenta i przekazuje jego zdarzenia, odpowiedzi i koszt.",
-"Where needs come from and progress goes back to.":"Stąd przychodzą potrzeby i tu wraca postęp.",
-"A block describes itself, so plugins will be able to add their own.":"Klocek sam się opisuje, więc pluginy będą mogły dodawać własne.",
-"The Inbox is always there. Messengers will read the same entries.":"Inbox jest zawsze. Komunikatory będą czytać te same wpisy.",
-"Workflow diagram: order, DEV, CI, REV, human, with a fix loop and an arbiter":"Schemat workflow: zlecenie, DEV, CI, REV, człowiek, z pętlą poprawek i arbitrem",
-"Workflow diagram: order, writer, artist, producer, critic, human, YouTube, Instagram, newsletter, with ways back to the artist and the writer":"Schemat workflow: zlecenie, autor, grafik, producent, krytyk, człowiek, YouTube, Instagram, newsletter, z powrotami do grafika i autora",
-"Blocks from plugins":"Klocki z pluginów"},T=t=>lang==='pl'&&PL[t]||t;
+let lang='en';const PL={
+  "An organisation for autonomous agents": "Organizacja pracy dla autonomicznych agentów",
+  "Must it happen? Code makes sure.": "Musi się wydarzyć? Pilnuje tego kod.",
+  "An approval belongs to one exact commit": "Zgoda dotyczy konkretnego commita",
+  "Needs judgement? The Capy decides.": "Wymaga oceny? Decyduje Capy.",
+  "Whether the reviewer has a point": "Czy uwaga recenzenta jest słuszna",
+  "Human": "Człowiek",
+  "Under the hood": "Pod maską",
+  "<b>Ranch Core:<\/b> the rules, the workflow engine and state in a database, with no dependency on Backstage": "<b>Ranch Core:<\/b> reguły, silnik workflow i stan w bazie, bez zależności od Backstage",
+  "the runner opens the connection<i><\/i>WebSocket: state, orders, results": "runner sam otwiera połączenie<i><\/i>WebSocket: stan, zlecenia, wyniki",
+  "A host with herds": "Host ze stadami",
+  "Any machine, even a laptop behind NAT.": "Dowolna maszyna, także laptop za NAT.",
+  "<b>Runner:<\/b> starts Capies and enforces the time limits": "<b>Runner:<\/b> uruchamia Capies i pilnuje limitów",
+  "Inspiration": "Inspiracja",
+  "What it is": "Czym jest",
+  "What inspired us": "Co nas zainspirowało",
+  "What we do differently": "Co robimy inaczej",
+  "Where we are": "Gdzie jesteśmy",
+  "What we don’t know yet": "Czego jeszcze nie wiemy",
+  "Capy Ranch, part of Software Fabric": "Capy Ranch, część projektu Software Fabric",
+  "DEV is writing": "DEV pisze",
+  "Order": "Zlecenie",
+  "Done": "Gotowe",
+  "green": "zielone",
+  "red": "czerwone",
+  "approved": "zgoda",
+  "changes": "uwagi",
+  "3rd rejection": "3. odrzucenie",
+  "3rd time": "3. raz",
+  "REV is right": "racja REV",
+  "DEV is right": "racja DEV",
+  "The Capy clones the repository, edits a file and opens a PR. The broken link is in it.": "Capy klonuje repozytorium, zmienia plik i otwiera PR. Zły link jest w środku.",
+  "CI is red": "CI jest czerwone",
+  "The site tests catch the mistake. Nobody has to spot it in the PR, and REV knows nothing about it yet.": "Testy strony znajdują błąd. Nikt nie musi go wypatrzeć w PR, a REV jeszcze o niczym nie wie.",
+  "The same DEV fixes it": "Ta sama DEV poprawia",
+  "It gets the failure with a link and remembers what it did. A new commit appears.": "Dostaje błąd z linkiem i pamięta, co robiła. Powstaje nowy commit.",
+  "CI is green": "CI jest zielone",
+  "What counts is the result for the new commit, not the old one.": "Liczy się wynik dla nowego commita, nie dla poprzedniego.",
+  "REV reviews and approves": "REV ocenia i akceptuje",
+  "It only sees the fixed version. Its approval is tied to that commit.": "Widzi tylko poprawioną wersję. Jej zgoda jest przypięta do tego commita.",
+  "The PR waits for a human": "PR czeka na człowieka",
+  "CI is checking the commit": "CI sprawdza commit",
+  "Pause": "Pauza",
+  "Play again": "Odtwórz od początku",
+  "Play": "Odtwórz",
+  "Goal": "Cel",
+  "Tasks": "Zadania",
+  "Guest checkout form": "Formularz zakupu dla gościa",
+  "waits for the answer": "czeka na odpowiedź",
+  "Tell customers about it": "Powiadomienie klientów",
+  "waits for the form": "czeka na formularz",
+  "From a goal to a result": "Od celu do wyniku",
+  "Guests can check out without an account": "Gość może kupić bez zakładania konta",
+  "Task": "Zadanie",
+  "a Mac on a desk": "Mac na biurku",
+  "small, fast model": "mały, szybki model",
+  "large model": "duży model",
+  "a Linux server": "serwer z Linuksem",
+  "at home, behind NAT": "w domu, za NAT",
+  "local model": "model lokalny",
+  "One ranch, many machines": "Jedno ranczo, wiele maszyn",
+  "n8n has workflows too. What is different?": "n8n też ma workflow. Czym to się różni?",
+  "Fuses for time, money and loops": "Bezpieczniki na czas, koszty i pętle",
+  "Time": "Czas",
+  "15 minutes": "15 minut",
+  "2 hours": "2 godziny",
+  "of work in one attempt. Waiting for you or for a model limit doesn’t count.": "pracy w jednej próbie. Czekanie na Ciebie albo na limit modelu się nie liczy.",
+  "Money": "Koszty",
+  "Loops": "Pętle",
+  "2 fixes": "2 poprawki",
+  "10 passes": "10 przejść",
+  "Roles, and the herds that fill them": "Role i stada, które je obsadzają",
+  "Reviewer": "Recenzent",
+  "Your own role": "Twoja własna rola",
+  "<b>Personality<\/b> system prompt": "<b>Osobowość<\/b> prompt systemowy",
+  "<b>Knowledge<\/b> skills and documents": "<b>Wiedza<\/b> skills i dokumenty",
+  "<b>Abilities<\/b> MCP and tools": "<b>Możliwości<\/b> MCP i narzędzia",
+  "<b>Engine<\/b> harness and model": "<b>Napęd<\/b> harness i model",
+  "<b>Places<\/b> how many Capies at once": "<b>Miejsca<\/b> ile Capies naraz",
+  "How a Capy comes to life": "Jak Capy przychodzi na świat",
+  "Why Backstage": "Dlaczego Backstage",
+  "Knowledge is already there": "Wiedza już tam jest",
+  "One place, one set of permissions": "Jedno miejsce, jedne uprawnienia",
+  "An empty catalog is fine": "Pusty katalog wystarczy",
+  "From a goal to the right repositories": "Od celu do właściwych repozytoriów",
+  "A step needs a DEV": "Krok potrzebuje DEV",
+  "Herds with this role": "Stada z tą rolą",
+  "Host with a free place": "Host z wolnym miejscem",
+  "New Capy": "Nowa Capy",
+  "“Guests can pay without an account”": "„Gość płaci bez konta”",
+  "Checkout service": "Usługa koszyka",
+  "Two tasks": "Dwa zadania",
+  "Close": "Zamknij",
+  "How a question reaches you": "Jak pytanie trafia do Ciebie",
+  "Capy asks": "Capy pyta",
+  "You answer": "Odpowiadasz",
+  "Same session": "Ta sama sesja",
+  "This is what it looks like": "Tak to wygląda",
+  "Every task, what it waits for and on whom. You can see which Capy is at work and which one ran out of model quota.": "Wszystkie zadania razem z tym, na co i na kogo czekają. Widać, która Capy pracuje, a której skończył się limit modelu.",
+  "Board": "Tablica",
+  "A finished task on its workflow. The numbers show how often the run passed each block, and Replay plays it back.": "Skończone zadanie na swoim workflow. Liczby pokazują, ile razy przebieg przeszedł przez dany klocek, a Replay go odtwarza.",
+  "Run of a task": "Przebieg zadania",
+  "A loop without code: a writer, a critic and a condition that stops it after three rounds.": "Pętla bez kodu: autor, krytyk i warunek, który zatrzymuje ją po trzech rundach.",
+  "Everything that needs a person: questions, pull requests, problems and results.": "Wszystko, co wymaga człowieka: pytania, pull requesty, problemy i wyniki.",
+  "The machines, their herds and every Capy, with a switch that stops new work from coming in.": "Maszyny, ich stada i każda Capy, z przełącznikiem, który wstrzymuje nowe zlecenia.",
+  "Herds": "Stada",
+  "Free-range agents. Solid fences.": "Agenci z wolnego wybiegu. Solidne ogrodzenie.",
+  "Code is only the first product": "Kod to tylko pierwszy produkt",
+  "Document": "Dokument",
+  "Email": "Mail",
+  "Graphic": "Grafika",
+  "Video": "Wideo",
+  "Code": "Kod",
+  "Artist": "Grafik",
+  "Producer": "Producent",
+  "Not this one": "Do poprawy",
+  "The writer drafts the words": "Autor pisze teksty",
+  "A document and an email from one order, in one session.": "Dokument i mail z jednego zlecenia, w jednej sesji.",
+  "The artist makes the graphic": "Grafik robi grafikę",
+  "It gets the text as a variable, so nobody copies anything by hand.": "Dostaje tekst jako zmienną, więc nikt niczego nie przekleja ręcznie.",
+  "The producer makes the video": "Producent robi wideo",
+  "Picture and sound in one file. It could be a completely different agent behind another adapter.": "Obraz i dźwięk w jednym pliku. Może to być zupełnie inny agent, za innym adapterem.",
+  "The critic sends one thing back": "Krytyk odsyła jedną rzecz",
+  "The graphic doesn’t match the tone of the text. Everything else is fine.": "Grafika nie pasuje do tonu tekstu. Cała reszta jest w porządku.",
+  "The same artist paints it again": "Ten sam grafik poprawia",
+  "It remembers the order and gets the reason, so it changes only what is needed.": "Pamięta zlecenie i dostaje uzasadnienie, więc zmienia tylko to, co trzeba.",
+  "The critic accepts the kit": "Krytyk akceptuje zestaw",
+  "Now everything fits together.": "Teraz wszystko do siebie pasuje.",
+  "A human has the last word": "Ostatnie słowo ma człowiek",
+  "One approval for the whole kit, in the same Inbox as pull requests.": "Jedna zgoda na cały zestaw, w tym samym Inboxie co pull requesty.",
+  "Everything goes its own way": "Wszystko leci w swoją stronę",
+  "The video to YouTube, the graphic to Instagram, the text and the email out as a newsletter.": "Wideo na YouTube, grafika na Instagram, a tekst i mail jako newsletter.",
+  "Publish": "Publikacja",
+  "The whole team retires": "Cały zespół idzie na emeryturę",
+  "The work is delivered, so the places in the herds are free again.": "Praca jest oddana, więc miejsca w stadach są znów wolne.",
+  "The request is in the Inbox and on the board. The decision is yours.": "Prośba jest w Inboxie i na tablicy. Decyzja należy do Ciebie.",
+  "The merge launches your own pipeline. For the ranch, the task ends right here.": "Merge uruchamia Twój własny pipeline. Dla rancza zadanie kończy się właśnie tutaj.",
+  "A REV is made for this task": "Do tego zadania powstaje REV",
+  "A DEV is made for this task": "Do tego zadania powstaje DEV",
+  "The PR goes back to the human": "PR wraca do człowieka",
+  "Ranch": "Ranczo",
+  "Diagram": "Schemat",
+  "Everything around the core plugs in": "Wszystko wokół rdzenia jest wtyczką",
+  "rules, workflows, state": "zasady, workflow, stan",
+  "Agents": "Agenci",
+  "Your own": "Własny",
+  "Git providers": "Dostawcy Git",
+  "Pull requests, reviews, checks and short-lived tokens.": "Pull requesty, recenzje, checki i krótko żyjące tokeny.",
+  "Boards": "Tablice",
+  "Workflow blocks": "Klocki workflow",
+  "Built-in blocks": "Klocki wbudowane",
+  "Deploy": "Wdrożenie",
+  "Notifications": "Powiadomienia",
+  "A human asks for a change": "Człowiek prosi o zmianę",
+  "The link works, but the sentence is too long. One comment in the PR is enough, with no command for the agent.": "Link działa, ale zdanie jest za długie. Wystarczy jedna uwaga w PR, bez osobnego polecenia dla agenta.",
+  "The same DEV takes the comment": "Uwagę bierze ta sama DEV",
+  "It still remembers the task, so nobody has to explain it from the start.": "Nadal pamięta zadanie, więc nikt nie musi go tłumaczyć od początku.",
+  "CI is green again": "CI znów jest zielone",
+  "A new commit, so the checks start from scratch.": "To nowy commit, więc sprawdzanie zaczyna się od zera.",
+  "REV judges the new version": "REV ocenia nową wersję",
+  "The earlier approval was for an older commit, so it no longer counts.": "Wcześniejsza zgoda dotyczyła starszego commita, więc już się nie liczy.",
+  "The human approves and merges": "Człowiek akceptuje i scala",
+  "Second time lucky. The system notices the merge by itself.": "Za drugim razem się udało. System sam zauważa merge.",
+  "Both Capies retire": "Obie kapibary idą na emeryturę",
+  "The task is done, their places in the herds are free, and their history stays.": "Zadanie jest skończone, miejsca w stadach są wolne, a historia zostaje.",
+  "Comment": "Uwaga",
+  "comment": "uwaga",
+  "Retired": "Emerytura",
+  "One change, please": "Jedna poprawka",
+  "Approved": "Akceptuję",
+  "That was one workflow. You build the others.": "To był jeden workflow. Kolejne składasz sam.",
+  "Question": "Pytanie",
+  "Answer": "Odpowiedź",
+  "Writer": "Autor",
+  "Critic": "Krytyk",
+  "Text": "Tekst",
+  "Condition": "Warunek",
+  "works": "działa",
+  "planned": "w planie",
+  "idea": "pomysł",
+  "Why it exists": "Dlaczego powstało",
+  "where this could lead": "dokąd to może prowadzić",
+  "The loop of fixes has a limit": "Pętla poprawek ma limit",
+  "Where to start and how to solve the problem": "Od czego zacząć i jak rozwiązać problem",
+  "Whether to call in subagents": "Czy powołać subagentów",
+  "One task, from request to merge": "Jedno zadanie, od zlecenia do merge’a",
+  "Same role, a different developer": "Ta sama rola, inny developer",
+  "Payments without an account": "Płatności bez zakładania konta",
+  "“Hard, only a senior”": "„Trudne, tylko senior”",
+  "A typo in the footer": "Literówka w stopce",
+  "“One line, preferably a junior”": "„Jedna linijka, najlepiej junior”",
+  "Developer": "Developer",
+  "Writes the code and fixes it. It may disagree with a comment if it explains why.": "Pisze kod i go poprawia. Może się nie zgodzić z uwagą, jeśli to uzasadni.",
+  "Judges the change in its own session, possibly with another model.": "Ocenia zmianę we własnej sesji, także na innym modelu.",
+  "Arbiter": "Arbiter",
+  "Settles disputes between the developer and the reviewer. So far only in tests.": "Rozstrzyga spór developera z recenzentem. Na razie tylko w testach.",
+  "Security, documentation, design, marketing: whatever your work needs.": "Bezpieczeństwo, dokumentacja, design, marketing: co tylko jest potrzebne.",
+  "Capy Herd: a role with a setup": "Capy Herd, czyli rola z konfiguracją",
+  "A specialised herd on one host. Every Capy comes from such a herd.": "Wyspecjalizowane stado na jednym hoście. Każda Capy pochodzi z takiego stada.",
+  "For now the last three come from the harness on the host.": "Na razie te trzy ostatnie pochodzą z harnessu na hoście.",
+  "Ranch Planner": "Ranch Planner",
+  "Sets the goal, approves the plan, merges, answers. Whatever waits for a human lands in an Inbox that can’t be muted.": "Wyznacza cel, zatwierdza plan, scala, odpowiada. Co na niego czeka, trafia do Inboxa, którego nie da się wyciszyć.",
+  "of silence end the attempt. The same Capy tries once more, then we ask a human.": "ciszy i koniec próby. Ta sama Capy próbuje jeszcze raz, a potem pytamy człowieka.",
+  "Your budget": "Twój budżet",
+  "in dollars or tokens. There is no limit until you set one.": "w dolarach albo tokenach. Dopóki go nie ustawisz, limitu nie ma.",
+  "One pool": "Jedna pula",
+  "for all rounds of a block, so a loop doesn’t get a new one each time.": "na wszystkie rundy klocka, więc pętla nie dostaje co raz nowej.",
+  "of red CI and 3 rejections in the development workflow. Then a human or the arbiter steps in.": "czerwonego CI i 3 odrzucenia w workflow deweloperskim. Potem wchodzi człowiek albo arbiter.",
+  "through any block, in case somebody drew a loop by mistake.": "przez dowolny klocek, na wypadek pętli narysowanej przez pomyłkę.",
+  "Sometimes a second try or the arbiter is enough. When it isn’t, the task waits in your Inbox with the reason, and you decide what next.": "Czasem wystarczy druga próba albo arbiter. Gdy to za mało, zadanie czeka w Inboxie razem z powodem, a Ty decydujesz, co dalej.",
+  "Enlarge": "Powiększ",
+  "Ranch Foreman assigns the work": "Ranch Foreman rozdziela pracę",
+  "Hosts offer their free places, and herds decide what kind of Capy is born there.": "Ranch Foreman przydziela pracę stadom. Na każdym hoście runner uruchamia Capy zgodnie z konfiguracją stada.",
+  "Decisions live in one place, work happens on separate machines. After every event the engine looks at the whole state of the task again.": "Decyzje są w jednym miejscu, praca na osobnych maszynach. Po każdym zdarzeniu silnik ocenia cały stan zadania od nowa.",
+  "Backstage": "Backstage",
+  "The panel, the API and the engine in one process.": "Panel, API i silnik w jednym procesie.",
+  "<b>Panel:<\/b> board, workflow editor, Replay, Inbox": "<b>Panel:<\/b> tablica, edytor workflow, Replay, Inbox",
+  "<b>Harness:<\/b> runs the agent’s session and gives it tools": "<b>Harness:<\/b> prowadzi sesję agenta i daje mu narzędzia",
+  "Isolation depends on the harness": "Izolacja zależy od harnessu",
+  "What a Capy can reach follows from the harness you choose, what it offers, how it is set up and how we connect it.": "To, do czego Capy ma dostęp, wynika z wybranego harnessu, jego możliwości i konfiguracji oraz z tego, jak go podłączymy.",
+  "<i class=\"st st-on\">works<\/i> OpenCode, with a separate workspace and separate environment variables for each Capy. It is a starting point, not the final design: Capies on one host still share a system account, so the host should hold only what they may see.": "<i class=\"st st-on\">działa<\/i> OpenCode, a w nim niezależny workspace i osobne zmienne środowiskowe dla każdej Capy. To punkt wyjścia, a nie docelowy wybór: Capies na jednym hoście pracują dziś na wspólnym koncie systemowym, więc host powinien mieć tylko to, co mogą widzieć.",
+  "<i class=\"st st-plan\">planned<\/i> Work on the harness itself: skills, MCP and the sandbox.": "<i class=\"st st-plan\">w planie<\/i> Prace nad samym harnessem: skills, MCP i sandbox.",
+  "A Capy can ask at any moment. You don’t have to watch its session: the answer goes back to the same one.": "Capy może zapytać w każdej chwili. Nie musisz pilnować jej sesji: odpowiedź wraca do tej samej.",
+  "Why not something else": "Dlaczego nie inaczej",
+  "Can’t Claude Code or Codex do it alone?": "Czy Claude Code albo Codex nie zrobi tego sam?",
+  "What we learned from others": "Czego nauczyliśmy się od innych",
+  "Where we are and where we are going": "Gdzie jesteśmy i dokąd idziemy",
+  "under 8 min": "niecałe 8 min",
+  "from an approved plan to a PR ready for a human": "od zatwierdzenia planu do PR gotowego dla człowieka",
+  "3 min": "3 min",
+  "of that was waiting for CI": "z tego zajęło CI",
+  "about 2.5¢": "ok. 2,5 centa",
+  "for everything, planning included": "za całość, razem z podziałem na zadania",
+  "A stronger harness": "Mocniejszy harness",
+  "A team of people": "Zespół ludzi",
+  "Any kind of work": "Każda praca",
+  "The Ranch Planner reads the goal, the board and the repository, then proposes tasks and a workflow for each. You approve, edit or send it back.": "Ranch Planner analizuje cel, tablicę i repozytorium, a potem proponuje zadania i ich workflow. Ty zatwierdzasz, poprawiasz albo odsyłasz.",
+  "A Capy reads the repository and answers with the names of the files. Its GitHub token can only read.": "Capy czyta repozytorium i odpowiada, podając nazwy plików. Jej token GitHuba pozwala tylko na odczyt.",
+  "One Capy writes, another says what has to change, for three rounds at most.": "Jedna Capy pisze, druga mówi, co zmienić, najwyżej przez trzy rundy.",
+  "An adapter starts the agent and passes on its events, answers and cost.": "Adapter uruchamia agenta i przekazuje jego zdarzenia, odpowiedzi i koszt.",
+  "Boards supply goals and receive progress updates.": "Tablice przekazują cele i odbierają informacje o postępie.",
+  "A block describes itself, so plugins will be able to add their own.": "Klocek sam się opisuje, więc pluginy będą mogły dodawać własne.",
+  "The Inbox is always there. Messengers will read the same entries.": "Inbox jest zawsze. Komunikatory będą czytać te same wpisy.",
+  "Workflow diagram: order, DEV, CI, REV, human, with a fix loop and an arbiter": "Schemat workflow: zlecenie, DEV, CI, REV, człowiek, z pętlą poprawek i arbitrem",
+  "Workflow diagram: order, writer, artist, producer, critic, human, YouTube, Instagram, newsletter, with ways back to the artist and the writer": "Schemat workflow: zlecenie, autor, grafik, producent, krytyk, człowiek, YouTube, Instagram, newsletter, z powrotami do grafika i autora",
+  "Blocks from plugins": "Klocki z pluginów"
+},T=t=>lang==='pl'&&PL[t]||t;
 const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 /* ranch */
@@ -798,7 +779,7 @@ if(!calm)setInterval(()=>{if(scrollY<innerHeight)scene(++tick)},420);
 
 let ciHold=0
 const touched=new Set()
-const captions={
+const polishCaptions={
 '':[
 ['Kod','DEV otwiera pull request','W zmianie jest link do nieistniejącej strony. Teraz sprawdzą go automatyczne testy.'],
 ['CI 1','CI wykrywa niedziałający link','Test linków kończy się błędem. Wynik trafia do DEV, a recenzent czeka na poprawkę.','bad'],
@@ -823,21 +804,56 @@ const captions={
 ['Decyzja','Zatwierdzasz publikację','W Inboxie oceniasz wszystkie materiały razem. Jedna decyzja uruchamia publikację.','human'],
 ['Wysyłka','Materiały trafiają do odbiorców','Film trafia na YouTube, grafika na Instagram, a newsletter do subskrybentów.'],
 ['Koniec','Zespół kończy pracę','Po publikacji wszystkie cztery Capy zwalniają miejsca w stadach.','ok']]}
+const englishCaptions={
+  '': [
+    ['Code','DEV opens a pull request','The change links to a page that does not exist. Automated checks run on the new commit.'],
+    ['CI 1','CI catches the broken link','The link check fails. DEV gets the report while the reviewer waits for a fix.'],
+    ['Fix','DEV corrects the URL','The same Capy reads the test report and pushes a second commit.'],
+    ['CI 2','The corrected link works','The second commit passes the checks. REV can now start the review.'],
+    ['Review','REV approves the second commit','The reviewer checks the fix in a separate session. Approval applies only to this revision.'],
+    ['Decision','The pull request is ready for you','The Inbox links to the change and its review. You can merge it or request changes.'],
+    ['Feedback','You ask for shorter copy','The link works, but the sentence is too long. You select “Request changes” on GitHub.'],
+    ['Edit','DEV shortens the sentence','The developer resumes the same session and pushes a third commit.'],
+    ['CI 3','The third commit passes','Only the wording changed, but the new commit still needs its own checks.'],
+    ['Review','REV checks the latest version','The previous approval stays in the history. The reviewer approves the third commit.'],
+    ['Merge','You merge the pull request','The GitHub connector reports the merge. Ranch Foreman closes the task.'],
+    ['Deploy','Your pipeline deploys the change','In this example, merging triggers an external pipeline configured by the project team.'],
+    ['Done','Both Capies retire','Their slots are free again. The board keeps a record of changes, checks and decisions.']
+  ],
+  'k-': [
+    ['Copy','The writer drafts the copy','One brief produces a feature description and an email for subscribers.'],
+    ['Artwork','The artist draws the illustration','The workflow passes the feature description to the artist as a variable.'],
+    ['Video','The producer makes a video','The producer combines the copy and the artwork.'],
+    ['Feedback','The critic returns the artwork','The illustration clashes with the tone of the copy. The other work can stay as it is.'],
+    ['Revision','The artist revises the illustration','The feedback goes back to the original session, where the artist still has the brief.'],
+    ['Review','The critic approves the set','The revised artwork now fits the copy and video.'],
+    ['Decision','You approve publication','You review everything in the Inbox. One decision releases all the material.'],
+    ['Publish','The campaign goes live','The video goes to YouTube, the artwork to Instagram and the email to subscribers.'],
+    ['Done','The team wraps up','All four Capies release their slots after publication.']
+  ]
+};
+function captionsFor(k){return (lang==='en'?englishCaptions:polishCaptions)[k]}
 function buildTrack(k){
- if($(k+'tl').childElementCount)return
- $(k+'tl').innerHTML=captions[k].map(([label,title,,tone],i)=>`<button data-i="${i}" style="--tone:${({ok:'#70dfad',bad:'#ff8a91',human:'#ffc078'})[tone]||'#b0b7ff'}" aria-label="${i+1}. ${title}" title="${title}"><i></i><span>${label}</span></button>`).join('')
+ const track=$(k+'tl')
+ if(track.dataset.lang===lang)return
+ track.dataset.lang=lang
+ delete track.dataset.state
+ $(k+'tl').innerHTML=captionsFor(k).map(([label,title],i)=>`<button data-i="${i}" style="--tone:${({ok:'#70dfad',bad:'#ff8a91',human:'#ffc078'})[polishCaptions[k][i][3]]||'#b0b7ff'}" aria-label="${i+1}. ${title}" title="${title}"><i></i><span>${label}</span></button>`).join('')
 }
 function updateDeck(k,i,f,running,testing){
- const list=captions[k],track=$(k+'tl'),n=list.length,button=$(k+'play')
+ const list=captionsFor(k),track=$(k+'tl'),n=list.length,button=$(k+'play')
  const key=[i,testing,running,i===n-1&&f>=1].join('/')
  if(track.dataset.state!==key){
   track.dataset.state=key
   const [,title,body]=list[i]
-  const order=({1:'pierwszy',3:'drugi',8:'trzeci'})[i]
-  $(k+'count').textContent='Krok '+(i+1)+' z '+n
-  const content=testing?'<b>CI sprawdza '+order+' commit</b>Trwają automatyczne testy. DEV czeka na wynik bez wywoływania modelu.':'<b>'+title+'</b>'+body
+  const en=lang==='en'
+  const order=(en?{1:'first',3:'second',8:'third'}:{1:'pierwszy',3:'drugi',8:'trzeci'})[i]
+  $(k+'count').textContent=en?'Step '+(i+1)+' of '+n:'Krok '+(i+1)+' z '+n
+  const checking=en?'<b>CI checks the '+order+' commit</b>Tests are running. DEV waits without calling the model.':'<b>CI sprawdza '+order+' commit</b>Trwają automatyczne testy. DEV czeka na wynik bez wywoływania modelu.'
+  const content=testing?checking:'<b>'+title+'</b>'+body
   if($(k+'say').innerHTML!==content)$(k+'say').innerHTML=content
-  button.textContent=running?'Pauza':i===n-1&&f>=1?'Od początku':f===1?'Dalej':'Wznów'
+  const controls=en?['Pause','Restart','Next','Resume']:['Pauza','Od początku','Dalej','Wznów']
+  button.textContent=controls[running?0:i===n-1&&f>=1?1:f===1?2:3]
   $(k+'prev').disabled=i===0;$(k+'next').disabled=i===n-1
   Array.from(track.children).forEach((el,j)=>{
    el.toggleAttribute('data-done',j<i)
@@ -928,7 +944,7 @@ const drawRest=()=>{}
 const mark=k=>`<i class="st st-${k}">${T({on:'works',plan:'planned',idea:'idea'}[k])}</i>`;
 const chip=([k,t])=>`<span class="${k}">${k==='capy'?'<img class="px" src="img/idle.png" alt="">':''}${T(t)}</span>`;
 const flows=[
-['Plan with code','Planning','on',"The Ranch Planner reads the need, the board and the repository, then proposes tasks and a workflow for each. You approve, edit or send it back.",[['start','Need'],['capy','Ranch Planner'],['human','Human'],['end','Tasks']]],
+['Plan with code','Planning','on',"The Ranch Planner reads the goal, the board and the repository, then proposes tasks and a workflow for each. You approve, edit or send it back.",[['start','Goal'],['capy','Ranch Planner'],['human','Human'],['end','Tasks']]],
 ['Question about code','Delivery','on',"A Capy reads the repository and answers with the names of the files. Its GitHub token can only read.",[['start','Question'],['capy','REV'],['end','Answer']]],
 ['Reviewed text','Delivery','on',"One Capy writes, another says what has to change, for three rounds at most.",[['start','Order'],['capy','Writer'],['capy','Critic'],['sys','Condition'],['end','Text']]]];
 const drawFlows=()=>{$('wfs').innerHTML=flows.map(([n,kind,s,d,b])=>`<div class="wf"><div><h3>${T(n)}</h3><div class="kd"><em>${kind}</em>${mark(s)}</div><p>${T(d)}</p></div><div class="flow">${b.map(chip).join('')}</div></div>`).join('')};
@@ -936,7 +952,7 @@ drawFlows();
 const slots=[
 ['Agents',"An adapter starts the agent and passes on its events, answers and cost.",[['on','OpenCode'],['plan','Claude Code','Codex'],['idea','Your own']]],
 ['Git providers','Pull requests, reviews, checks and short-lived tokens.',[['on','GitHub'],['idea','GitLab','Bitbucket']]],
-['Boards',"Where needs come from and progress goes back to.",[['on','Linear'],['idea','Jira','GitHub Issues']]],
+['Boards',"Boards supply goals and receive progress updates.",[['on','Linear'],['idea','Jira','GitHub Issues']]],
 ['Workflow blocks',"A block describes itself, so plugins will be able to add their own.",[['on','Built-in blocks'],['plan','Blocks from plugins'],['idea','Deploy','YouTube','Drive']]],
 ['Notifications',"The Inbox is always there. Messengers will read the same entries.",[['on','Inbox'],['plan','Slack','Telegram']]]];
 const drawSlots=()=>{$('bornflow').innerHTML=[['start','A step needs a DEV'],['sys','Ranch Foreman'],['sys','Runner'],['capy','New Capy']].map(chip).join('');$('catflow').innerHTML=[['start','“Guests can pay without an account”'],['sys','Checkout service'],['sys','shop + payments'],['end','Two tasks']].map(chip).join('');$('askflow').innerHTML=[['capy','Capy asks'],['sys','Runner'],['sys','Ranch Core'],['sys','Inbox'],['human','You answer'],['capy','Same session']].map(chip).join('');$('slots').innerHTML=slots.map(([n,d,g])=>`<article><h4>${T(n)}</h4><p>${T(d)}</p><ul>${g.map(([s,...x])=>x.map(y=>`<li class="st-${s}" title="${T({on:'works',plan:'planned',idea:'idea'}[s])}">${T(y)}</li>`).join('')).join('')}</ul></article>`).join('')};
@@ -1002,10 +1018,48 @@ document.querySelectorAll('.shot').forEach(b=>b.onclick=()=>{const i=b.firstChil
 /* a click on the picture goes between the whole of it and full size, keeping the place under the pointer */
 zimg.onclick=e=>{const r=zimg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;if(zin.classList.toggle('big')){zin.scrollLeft=x*zimg.offsetWidth-zin.clientWidth/2;zin.scrollTop=y*zimg.offsetHeight-zin.clientHeight/2}};
 $('zoomx').onclick=()=>zoom.close();zin.onclick=e=>{if(e.target===zin)zoom.close()};
-const fixed=[...document.querySelectorAll('body *')].filter(e=>PL[e.innerHTML.trim()]&&!e.closest('code,.needtag,.example,#askflow,#bornflow,#catflow,#k-g,#k-signs,#k-bub,#k-say,#k-arts,#k-tl,#k-play,#slots,#tl2,#bub,#signs,#wfs,#ranch,#say,#tl,#poses,#cmp,#g,#play')).map(e=>[e,e.innerHTML.trim()]);
-const labels=[...document.querySelectorAll('svg[aria-label]')].map(e=>[e,e.getAttribute('aria-label')]);
-function speak(l){lang=l;labels.forEach(([e,t])=>e.setAttribute('aria-label',T(t)));document.documentElement.lang=l;fixed.forEach(([e,t])=>e.innerHTML=T(t));$('lang').textContent=l==='pl'?'English':'Polski';drawHerd();drawTl();drawRest();drawFlows();drawSlots();kbuild();kdraw();build()}
-speak('pl')
+// Capture only static copy. Simulation controls keep their event handlers and progress.
+const textPairs=[...document.querySelectorAll('[data-en]')].map(e=>[e,e.innerHTML,e.dataset.en]);
+const originals=[...document.querySelectorAll('body *')].filter(e=>
+  !e.closest('[data-en],code,.example,#askflow,#bornflow,#catflow,#k-g,#k-signs,#k-bub,#k-say,#k-arts,#k-tl,#k-play,#slots,#bub,#signs,#wfs,#ranch,#say,#tl,#g,#play') &&
+  !e.querySelector('[data-en]') && Object.hasOwn(PL,e.innerHTML.trim())
+).map(e=>[e,e.innerHTML.trim()]);
+const attributes=[];
+for(const name of ['aria-label','title','alt']){
+  for(const el of document.querySelectorAll('['+name+']')){
+    const value=el.getAttribute(name);
+    const english=el.getAttribute('data-en-'+name);
+    if(english||PL[value])attributes.push([el,name,english?value:PL[value],english||value]);
+  }
+}
+const meta=document.querySelector('meta[name="description"]');
+const polishMeta=meta.content, polishTitle=document.title;
+const switches=document.querySelectorAll('[data-language]');
+function speak(l){
+  lang=l;
+  const en=l==='en';
+  document.documentElement.lang=l;
+  document.title=en?'Capy · Specifications and AI agents in Backstage':polishTitle;
+  meta.content=en?'Explore Capy Specs, Ranch and Runner. Follow an interactive example from a specification and a plan to code review in Backstage.':polishMeta;
+  for(const [el,pl,english] of textPairs)el.innerHTML=en?english:pl;
+  for(const [el,key] of originals)el.innerHTML=T(key);
+  for(const [el,name,pl,english] of attributes)el.setAttribute(name,en?english:pl);
+  switches.forEach(el=>el.setAttribute('aria-pressed',el.dataset.language===l));
+  drawHerd();drawTl();drawFlows();drawSlots();kbuild();kdraw();build();
+  document.dispatchEvent(new Event('capy-language'));
+}
+const selection=new URLSearchParams(location.search).get('lang');
+let saved;
+try{saved=localStorage.getItem('capy.language')}catch{}
+speak((selection||saved)==='en'?'en':'pl');
+switches.forEach(button=>button.addEventListener('click',()=>{
+  const language=button.dataset.language;
+  if(language!==lang)speak(language);
+  const url=new URL(location.href);
+  url.searchParams.set('lang',language);
+  history.replaceState(null,'',url);
+  try{localStorage.setItem('capy.language',language)}catch{}
+}));
 for(const k of ['', 'k-']){
  const go=i=>{touched.add(k);if(k){kstop();kc=i;kf=1;kdraw()}else{stop();cur=i;frac=1;ciHold=0;draw()}}
  $(k+'tl').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)}
@@ -1017,24 +1071,41 @@ for(const k of ['', 'k-']){
 </script>
 <script>
 {
- const stages=[
+ const steps=document.querySelectorAll('#specs button');
+ const examples=document.querySelectorAll('#specs article');
+ steps.forEach((button,index)=>button.addEventListener('click',()=>{
+   steps.forEach((step,i)=>step.setAttribute('aria-pressed',i===index));
+   examples.forEach((example,i)=>example.hidden=i!==index);
+ }));
+ const stagesPL=[
  ['Do zaplanowania','','','','Na początku znasz tylko cel. Wybierz „Propozycja”, żeby zobaczyć, jak Ranch Planner dzieli ten cel na zadania.'],
  ['Plan do akceptacji','Propozycja','Propozycja','Propozycja','Ranch Planner proponuje trzy zadania i kolejność ich wykonania. Możesz jeszcze zmienić zakres każdego z nich.'],
  ['W toku','W pracy','Czeka na analizę','Czeka na formularz','Po akceptacji planu agent sprawdza obsługę płatności. Bez odpowiedzi DEV nie ma jeszcze kompletu wymagań.'],
  ['W toku','Gotowe','Czeka na akceptację PR-a','Czeka na formularz','Kod jest gotowy do oceny. Dopiero scalenie PR-a zakończy zadanie i odblokuje przygotowanie wiadomości.'],
  ['W toku','Gotowe','Gotowe','W recenzji','Formularz jest scalony. Autor opisuje gotową funkcję, a drugi agent sprawdza treść wiadomości.'],
  ['Zakończony','Gotowe','Gotowe','Gotowe','Wszystkie trzy zadania zakończyły się powodzeniem. Ranch Core aktualizuje status celu, a integracja z tablicą zewnętrzną przekazuje wynik do źródła.']]
+ const stagesEN=[
+ ['Awaiting a plan','','','','Start with the goal. Choose “Proposal” to see how Ranch Planner breaks it into tasks.'],
+ ['Awaiting approval','Proposed','Proposed','Proposed','Ranch Planner suggests three tasks and their order. You can still adjust the scope of each task.'],
+ ['In progress','In progress','Waiting for analysis','Waiting for the form','Once you approve the plan, an agent examines payment handling. DEV needs that answer to finish defining the form.'],
+ ['In progress','Done','Awaiting PR approval','Waiting for the form','The code is ready for review. Merging the pull request completes this task and unblocks the confirmation email.'],
+ ['In progress','Done','Done','In review','The form has been merged. One agent writes about the new feature and another reviews the message.'],
+ ['Done','Done','Done','Done','All three tasks succeeded. Ranch updates the goal and the connector reports the result to the original board.']
+ ];
+ let phase=0;
+ document.addEventListener('capy-language',()=>render(phase));
  const buttons=[...document.querySelectorAll('#phases button')]
  function render(n){
- const row=stages[n]
+ phase=n;
+ const row=(document.documentElement.lang==='en'?stagesEN:stagesPL)[n]
  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===n))
- document.getElementById('needstate').textContent=row[0]
+ document.getElementById('goalstate').textContent=row[0]
  document.getElementById('phasecopy').textContent=row[4]
  const branch=document.querySelector('.branch'),right=branch.querySelector('.children')
  right.hidden=false
  right.inert=n===0
  branch.offsetWidth
- branch.classList.toggle('splitneed',n>0)
+ branch.classList.toggle('splitgoal',n>0)
  if(n===0)right.hidden=true
  branch.querySelector('.goal').classList.toggle('done',n===5)
  branch.querySelectorAll('.jobs article').forEach((el,j)=>{
